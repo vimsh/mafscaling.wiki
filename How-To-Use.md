@@ -206,9 +206,7 @@ Also, please note that collected data and correction applied may be greater than
 
 **Usage:**
 
-You really need to nail CL portion of your MAF scaling first!  
-
-_You may not nail the calibration in one shot, so rinse and repeat until you're happy with the scaling. Also, it is VERY important that you collect data at a constant temperature. If you collect data at 30F one day and then 60F next week, it will totally screw up the process._  
+_You won't nail the calibration in one shot, so rinse and repeat until you're happy with the scaling. Also, it is VERY important that you collect data at a constant temperature. If you collect data at 30F one day and then 60F next week, it will totally screw up the process._  
 
 
 _**Data Tab**_
@@ -219,20 +217,27 @@ _use right mouse button click to see the menu of available actions on tables._
 
 _for quick selection of cells in a table click on the first cell, hold shift key and click on the last cell; all the cells in between will be highlighted._
 
-
-
+**This screen is the same as the screen for Open Loop**
 ![](http://i846.photobucket.com/albums/ab23/vladimsh/ol.png)
 
 
-1. Do several 3rd or 4th gear WOT logs from 2000 rpm to redline, log "Throttle Angle %", "AFR Learning (LTFT)", "AFR Correction (STFT)", "MAF Voltage", "AFR" from Wideband O2 (unless your car O2 is WB), "Engine Speed", and "Engine Load (g/rev)". If your logging tool allows it, also log "Commanded Afr".
+1. Go for a drive to ensure car as it normal operating temp (5 minute drive should be fine in warm areas, longer for colder areas).
 
-2. If you have map switching option and log a single file with multiple maps then you must log "Commanded Afr" as there is no on-the-fly switching of "Primary Open Loop Fueling" table.
+2. Make sure you're logging "Time", "MAF Voltage", "IAT", "CL/OL Status", "AFR Learning (LTFT)", "AFR Correction (STFT)", "AFR Stock Sensor", "Engine Speed", and "Engine Load (g/rev)".
+
+ * NO SUDDEN THROTTLE CHANGES - it is very important to keep throttle as smooth and consistent as possible. It is best to ONLY enable/start logging once you are at the signed speed for the street you are driving on and there is a good stretch of road for logging (ie. no stop lights etc). If you need to stop, slowdown, speed up quickly - you should disable/stop logging. Then when you are back at correct speed, enable/start logging again. If you continue to log data while you stop, start, speed up, slow down, with constant sudden throttle changes, the data collected can skew the results and your MAF scaling can be dramatically out for any MAFv where these sudden throttle changes occurred.
+
+ * RECORD AT LEAST 30 minutes of highway/freeway driving in your top gear as close to the point where you switch from closed loop to open loop (eg if you use RomRaider for logging you can see when you switch from closed loop to open loop as the "CL/OL Fueling" value will change from "8" to "10"). A highway/freeway with a long, constant incline is best - this will allow you to gather data points for the upper most region of the closed loop section of your MAF Sensor Scaling table (MAFv of around 2.8v).
+
+ * RECORD AT LEAST 30 minutes of general driving. This can include driving to/from shops, movies, work etc.
+
+ * RECORD AT LEAST 15 minutes of slow speed driving - around an empty car park is best.
 
 3. Open your tune in RomRaider.
 
 4. Expand "Mass Airflow /Engine Load" tables group and copy "MAF Sensor Scaling" table by clicking "Edit"->"Copy Table" into the first cell of "Current MAF Scaling" table on the tool. If you copy MAF scaling from a vertically laid out table then use "Paste Vertical" right click menu option.
 
-5. If you did not log "Commanded Afr", click "POL Fueling" button to set open loop fueling data. 
+5. Click "POL Fueling" button to set open loop fueling data. 
 
  * Open your tune in RomRaider.
 
@@ -242,14 +247,13 @@ _for quick selection of cells in a table click on the first cell, hold shift key
 
  * Most likely the "Primary Open Loop Fueling" table will stay the same, so for auto-loading next time you can click on "Set Default" and save this table in a new file. If you do have another tune with a different "Primary Open Loop Fueling" table, you can click on "Clear" to clear out table, then paste data from second "Primary Open Loop Fueling" table, click on "Set Default" and save this table in a new file. To switch between different Primary Open Loop Fueling tables saved in files click on "Clear" to clear table, then click on "Load" to load data from file, then click on "Set Default" so that next time it will be loaded automatically.
 
-
-6. If you did log "Commanded Afr" then you must set the column name in settings screen while loading log file. If that column is empty then "Primary Open Loop Fueling" table is used and values are interpolated from table (much slower).
-
-7. Now you have two ways to proceed: 
+6. Now you have two ways to proceed: 
 
  * If you have saved data from previous run and would like to see the graphs or modify some data manually you can load that run using "Load" button.
 
- * If you just have log file(s) (make sure that log starts with column headers) with WOT pulls, then click on "Load Log" button, select your log file with WOT runs, select asked columns from log file AND set desired filters values. Please pay attention to filters on some columns to filter out noisy data. Once the log file is processed you should see WOT pull tables on the tool populated with data. If you have more log files just repeat this procedure until all 12 tables are loaded.
+ * If you just log file(s) (make sure that log starts with column headers) then click on "Load Log" button, select your log file, select asked columns from log file AND set desired filters values. Please pay attention to filters on some columns to filter out noisy data. Once the log file is processed you should see closed loop data populated in the table. Repeat this procedure to load more log files - the data will be appended to the table.
+
+-==========================================
 
   * Maf Voltage Minimum - this filter will throw away all data rows from log file where MAFV is below the specified value.
 

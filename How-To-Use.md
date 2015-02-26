@@ -84,16 +84,31 @@ _     use right mouse button click to see the menu of available actions on table
 6. If you did log "Commanded Afr" then you must set the column name in settings screen while loading log file. If that column is empty then "Primary Open Loop Fueling" table is used and values are interpolated from table (much slower).
 
 7. Now you have two ways to proceed: 
-If you have saved data from previous run and would like to see the graphs or modify some data manually you can load that run using "Load" button.
-If you just have log file(s) (make sure that log starts with column headers) with WOT pulls, then click on "Load Log" button, select your log file with WOT runs, select asked columns from log file AND set desired filters values. Please pay attention to filters on some columns to filter out noisy data. Once the log file is processed you should see WOT pull tables on the tool populated with data. If you have more log files just repeat this procedure until all 12 tables are loaded.
-Maf Voltage Minimum - this filter will throw away all data rows from log file where MAFV is below the specified value.
-WOT Stationary Point - this filter will throw away all data rows from log file where specified column (Throttle Angle, Accel Pedal Angle, or other) value is below the specified value.
-AFR Error +/- % Value - this filter will throw away all data rows from log file where calculated AFR Error % is greater than or less than specified deviation % value.
-Min WOT Enrichment - this is an override for values in Primary Open Loop Fueling table that exceed specified value. Some ROMs have "Minimum Primary Open Loop Enrichment (Throttle)" table which specifies minimum enrichment based on throttle position. Since this is a WOT MAF tool you should set this override to the value in that table set for the maximum throttle position. If your ROM does not have this table keep this value above 16
-OL/CL Transition - Number of Rows to Skip - this option may be used because some rows at the start and end of WOT may be incorrect due to variable WB delay.
-At this point you can save all the input data for future reference or re-scaling by clicking on "Save" button at the top bar.
-Click on "GO" button at the top bar right corner to generate corrected MAF curve. The "Chart" tab will open once data is processed.
-Chart Tab Note:     use mouse wheel to zoom in/out.     use Ctrl + left mouse button click to move the chart left/right/up/down (useful when chart is zoomed).     hover mouse over a point to see point values for x/y axes.     use left mouse button click-and-drag a curve point to move that point up/down (enabled for smoothing chart only). 
+
+ * If you have saved data from previous run and would like to see the graphs or modify some data manually you can load that run using "Load" button.
+
+ * If you just have log file(s) (make sure that log starts with column headers) with WOT pulls, then click on "Load Log" button, select your log file with WOT runs, select asked columns from log file AND set desired filters values. Please pay attention to filters on some columns to filter out noisy data. Once the log file is processed you should see WOT pull tables on the tool populated with data. If you have more log files just repeat this procedure until all 12 tables are loaded.
+
+  * Maf Voltage Minimum - this filter will throw away all data rows from log file where MAFV is below the specified value.
+
+  * WOT Stationary Point - this filter will throw away all data rows from log file where specified column (Throttle Angle, Accel Pedal Angle, or other) value is below the specified value.
+
+  * AFR Error +/- % Value - this filter will throw away all data rows from log file where calculated AFR Error % is greater than or less than specified deviation % value.
+
+  * Min WOT Enrichment - this is an override for values in Primary Open Loop Fueling table that exceed specified value. Some ROMs have "Minimum Primary Open Loop Enrichment (Throttle)" table which specifies minimum enrichment based on throttle position. Since this is a WOT MAF tool you should set this override to the value in that table set for the maximum throttle position. If your ROM does not have this table keep this value above 16
+
+  * OL/CL Transition - Number of Rows to Skip - this option may be used because some rows at the start and end of WOT may be incorrect due to variable WB delay.
+
+
+8. At this point you can save all the input data for future reference or re-scaling by clicking on "Save" button at the top bar.
+
+9. Click on "GO" button at the top bar right corner to generate corrected MAF curve. The "Chart" tab will open once data is processed.
+
+_**Chart Tab**_
+
+_Note:_
+_     use mouse wheel to zoom in/out.     use Ctrl + left mouse button click to move the chart left/right/up/down (useful when chart is zoomed).     hover mouse over a point to see point values for x/y axes.     use left mouse button click-and-drag a curve point to move that point up/down (enabled for smoothing chart only)._
+
 You can click on "MafV/RPM" checkbox to view MAF Voltage change over RPM change.
 You can click on "AFR Error" checkbox to view AFR Error % placement (scaling is on the right hand side).
 You can click on "Current" checkbox to view current MAF curve pasted into input "Current MAF Scaling" table on the "Data" tab.

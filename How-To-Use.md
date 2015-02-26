@@ -353,6 +353,8 @@ After the new MAF Voltage values are calculated, for each MAF Voltage cell a new
 
 **Usage:**
 
+![](http://i846.photobucket.com/albums/ab23/vladimsh/rescale.png)
+
 1. Put the new maximum desired voltage into the text box.
 
 2. Put the new minimum voltage into the text box.

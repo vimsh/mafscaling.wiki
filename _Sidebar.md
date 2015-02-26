@@ -3,7 +3,7 @@
  * [[General|How-To-Use#General]]
  * [[Open Loop|How-To-Use#Open-Loop]]
  * [[Closed Loop|How-To-Use#Closed-Loop]]
- * [[Rescale|How-To-Use#Rescale]]
+ * [[Rescale|How-To-Use#rescale]]
  * [[Load Comp|How-To-Use#Load-Comp]]
  * [[MAF IAT Comp|How-To-Use#MAF-IAT-Comp]]
  * [[MAF VE Calc|How-To-Use#MAF-VE-Calc]]

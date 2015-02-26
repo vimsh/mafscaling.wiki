@@ -59,11 +59,11 @@ _You may not nail the calibration in one shot, so rinse and repeat until you're 
 
 _**Data Tab**_
 
-_Note:
+_Note:_
 
-     use right mouse button click to see the menu of available actions on tables.
+     _use right mouse button click to see the menu of available actions on tables._
 
-     for quick selection of cells in a table click on the first cell, hold shift key and click on the last cell; all the cells in between will be highlighted._
+     _for quick selection of cells in a table click on the first cell, hold shift key and click on the last cell; all the cells in between will be highlighted._
 
 
 ![](http://i846.photobucket.com/albums/ab23/vladimsh/ol.png)
@@ -113,15 +113,15 @@ _Note:
 
 _**Chart Tab**_
 
-_Note:
+_Note:_
 
-     use mouse wheel to zoom in/out.
+     _use mouse wheel to zoom in/out._
 
-     use Ctrl + left mouse button click to move the chart left/right/up/down (useful when chart is zoomed).
+     _use Ctrl + left mouse button click to move the chart left/right/up/down (useful when chart is zoomed)._
  
-     hover mouse over a point to see point values for x/y axes.
+     _hover mouse over a point to see point values for x/y axes._
 
-     use left mouse button click-and-drag a curve point to move that point up/down (enabled for smoothing chart only)._
+     _use left mouse button click-and-drag a curve point to move that point up/down (enabled for smoothing chart only)._
 
 
 ![](http://i846.photobucket.com/albums/ab23/vladimsh/OL.png)

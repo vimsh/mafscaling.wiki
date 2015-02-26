@@ -66,7 +66,7 @@ _Note:
 ![](http://i846.photobucket.com/albums/ab23/vladimsh/ol.png)
 
 
-1. Do several 3rd or 4th gear WOT logs from 2000 rpm to redline, log "Throttle Angle %", "AFR Learning (LTFT)", "AFR Correction (STFT)", "MAF Voltage", "AFR" from Wideband O2 (unless your car O2 is WB), "Engine Speed", and "Engine Load". If your logging tool allows it, also log "Commanded Afr".
+1. Do several 3rd or 4th gear WOT logs from 2000 rpm to redline, log "Throttle Angle %", "AFR Learning (LTFT)", "AFR Correction (STFT)", "MAF Voltage", "AFR" from Wideband O2 (unless your car O2 is WB), "Engine Speed", and "Engine Load (g/rev)". If your logging tool allows it, also log "Commanded Afr".
 
 2. If you have map switching option and log a single file with multiple maps then you must log "Commanded Afr" as there is no on-the-fly switching of "Primary Open Loop Fueling" table.
 

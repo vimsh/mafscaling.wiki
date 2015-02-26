@@ -54,12 +54,13 @@ Also, please note that collected data and correction applied may be less than th
 
 You really need to nail CL portion of your MAF scaling first!  
 
-_You won't nail the calibration in one shot, so rinse and repeat until you're happy with the scaling. Also, it is VERY important that you collect data at a constant temperature. If you collect data at 30F one day and then 60F next week, it will totally screw up the process._  
+_You may not nail the calibration in one shot, so rinse and repeat until you're happy with the scaling. Also, it is VERY important that you collect data at a constant temperature. If you collect data at 30F one day and then 60F next week, it will totally screw up the process._  
+
 
 _**Data Tab**_
 
-_Note:_
-_     use right mouse button click to see the menu of available actions on tables.     for quick selection of cells in a table click on the first cell, hold shift key and click on the last cell; all the cells in between will be highlighted._
+_Note:
+     use right mouse button click to see the menu of available actions on tables.     for quick selection of cells in a table click on the first cell, hold shift key and click on the last cell; all the cells in between will be highlighted._
 
 
 1. Do several 3rd or 4th gear WOT logs from 2000 rpm to redline, log "Throttle Angle %", "AFR Learning (LTFT)", "AFR Correction (STFT)", "MAF Voltage", "AFR" from Wideband O2 (unless your car O2 is WB), "Engine Speed", and "Engine Load". If your logging tool allows it, also log "Commanded Afr".
@@ -106,8 +107,8 @@ _     use right mouse button click to see the menu of available actions on table
 
 _**Chart Tab**_
 
-_Note:_
-_     use mouse wheel to zoom in/out.     use Ctrl + left mouse button click to move the chart left/right/up/down (useful when chart is zoomed).     hover mouse over a point to see point values for x/y axes.     use left mouse button click-and-drag a curve point to move that point up/down (enabled for smoothing chart only)._
+_Note:
+     use mouse wheel to zoom in/out.     use Ctrl + left mouse button click to move the chart left/right/up/down (useful when chart is zoomed).     hover mouse over a point to see point values for x/y axes.     use left mouse button click-and-drag a curve point to move that point up/down (enabled for smoothing chart only)._
 
 You can click on "MafV/RPM" checkbox to view MAF Voltage change over RPM change.
 You can click on "AFR Error" checkbox to view AFR Error % placement (scaling is on the right hand side).

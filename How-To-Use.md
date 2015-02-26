@@ -1,4 +1,4 @@
-### General:
+#### General:
 
 Once you have downloaded the zip or tar.gz file you can unzip it to any folder you would like the program to reside in.
 
@@ -11,12 +11,12 @@ If the program doesn't startup please make sure that:
 1. you use look-and-feel that is available (WindowsLookAndFeel under Windows and MotifLookAndFeel under linux are always safe bet). 
 2. java is in your PATH. You can also specify java bin folder in the run script. 
 
-### [[Open Loop]]
-### [[Closed Loop]]
-### [[Closed Loop]]
-### [[Rescale]]
-### [[Load Comp]]
-### [[MAF IAT Comp]]
-### [[MAF VE Calc]]
-### [[Log Stats]]
-### [[Log View]]
+#### [[Open Loop]]
+#### [[Closed Loop]]
+#### [[Closed Loop]]
+#### [[Rescale]]
+#### [[Load Comp]]
+#### [[MAF IAT Comp]]
+#### [[MAF VE Calc]]
+#### [[Log Stats]]
+#### [[Log View]]

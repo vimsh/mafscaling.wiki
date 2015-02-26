@@ -59,6 +59,7 @@ _You may not nail the calibration in one shot, so rinse and repeat until you're 
 
 _**Data Tab**_
 
+
 _Note:_
 
      _use right mouse button click to see the menu of available actions on tables._

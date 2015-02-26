@@ -1,6 +1,6 @@
 * [[Home]]
 * [[How To Use]]
-* * [[General]]
+* * [[General|How-To-Use#general]]
 * * [[Open Loop]]
 * * [[Closed Loop]]
 * * [[Closed Loop]]

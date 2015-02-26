@@ -170,6 +170,9 @@ More info can be found **[here](http://forums.nasioc.com/forums/showthread.php?t
 
 
 #### Closed Loop
+
+![](http://i846.photobucket.com/albums/ab23/vladimsh/ol.png)
+
 #### Closed Loop
 #### Rescale
 #### Load Comp

@@ -1,4 +1,4 @@
-[here](http://forums.nasioc.com/forums/showthread.php?t=1427448&highlight=maf+scaling)[here](http://forums.nasioc.com/forums/showthread.php?t=1427448&highlight=maf+scaling)#### General:
+#### General:
 
 Once you have downloaded the zip or tar.gz file you can unzip it to any folder you would like the program to reside in.
 
@@ -125,7 +125,8 @@ Once you have smoothed the data to your liking, copy the data to your "MAF Senso
 10. If you do 6 or so WOT pulls each time, you should be able to get your OL MAF scaling to under 2-3% (use "AFR Error" scattered plot for visualization) within a couple of revisions. It will take many more revisions if you only do 1 or 2 WOT pulls at a time.
 
 
-More info can be found 
+More info can be found [here](http://forums.nasioc.com/forums/showthread.php?t=1427448&highlight=maf+scaling)
+
 
 #### Closed Loop
 #### Closed Loop

@@ -11,4 +11,4 @@ If the program doesn't startup please make sure that:
 
 * [[Open Loop]] 
 
-====Open Loop====
+How To Use#Open Loop

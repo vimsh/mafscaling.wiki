@@ -7,5 +7,5 @@
  * [[Load Comp|How-To-Use#Load-Comp]]
  * [[MAF IAT Comp|How-To-Use#MAF-IAT-Comp]]
  * [[MAF VE Calc|How-To-Use#MAF-VE-Calc]]
- * [[Log Stats|How-To-Use#log-stats]]
- * [[Log View|How-To-Use#log-view]]
+ * [[Log Stats|How-To-Use#Log-Stats]]
+ * [[Log View|How-To-Use#Log-View]]

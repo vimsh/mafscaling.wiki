@@ -1,4 +1,4 @@
-#### General:
+[here](http://forums.nasioc.com/forums/showthread.php?t=1427448&highlight=maf+scaling)[here](http://forums.nasioc.com/forums/showthread.php?t=1427448&highlight=maf+scaling)#### General:
 
 Once you have downloaded the zip or tar.gz file you can unzip it to any folder you would like the program to reside in.
 
@@ -24,7 +24,7 @@ A special 'thank you' to Td-d and Kodename47 for providing feedback.
 
 Logged MAF voltage and AFR % error are fitted to your current MAF scaling and new scaling is suggested. 
 
-The raw AFR is calculated as wideband AFR / ((100 - (LTFT + STFT)) / 100). The AFR % error is calculated as (raw AFR - interpolated AFR) / interpolated AFR * 100), where interpolated AFR is interpolated from "Primary Open Loop Fueling" table or (raw AFR - commanded AFR) / commanded AFR * 100) if you log "Commanded Afr" and set the column in settings. 
+The raw AFR is calculated as wideband `AFR / ((100 - (LTFT + STFT)) / 100)`. The AFR % error is calculated as `(raw AFR - interpolated AFR) / interpolated AFR * 100)`, where interpolated AFR is interpolated from "Primary Open Loop Fueling" table or `(raw AFR - commanded AFR) / commanded AFR * 100)` if you log "Commanded Afr" and set the column in settings. 
 
 The 'advantage' is that since a lot of the data points are between cells, it distributes the % error between cells based on how far your data point is from the cell value. 
 
@@ -56,23 +56,34 @@ You really need to nail CL portion of your MAF scaling first!
 
 _You won't nail the calibration in one shot, so rinse and repeat until you're happy with the scaling. Also, it is VERY important that you collect data at a constant temperature. If you collect data at 30F one day and then 60F next week, it will totally screw up the process._  
 
-Data Tab
+_**Data Tab**_
 
-_Note:
-     use right mouse button click to see the menu of available actions on tables.     for quick selection of cells in a table click on the first cell, hold shift key and click on the last cell; all the cells in between will be highlighted. _
+_Note:_
+_     use right mouse button click to see the menu of available actions on tables.     for quick selection of cells in a table click on the first cell, hold shift key and click on the last cell; all the cells in between will be highlighted._
 
 
-Do several 3rd or 4th gear WOT logs from 2000 rpm to redline, log "Throttle Angle %", "AFR Learning (LTFT)", "AFR Correction (STFT)", "MAF Voltage", "AFR" from Wideband O2 (unless your car O2 is WB), "Engine Speed", and "Engine Load". If your logging tool allows it, also log "Commanded Afr".
-If you have map switching option and log a single file with multiple maps then you must log "Commanded Afr" as there is no on-the-fly switching of "Primary Open Loop Fueling" table.
-Open your tune in RomRaider.
-Expand "Mass Airflow /Engine Load" tables group and copy "MAF Sensor Scaling" table by clicking "Edit"->"Copy Table" into the first cell of "Current MAF Scaling" table on the tool. If you copy MAF scaling from a vertically laid out table then use "Paste Vertical" right click menu option.
-If you did not log "Commanded Afr", click "POL Fueling" button to set open loop fueling data. 
-Open your tune in RomRaider.
-Expand "Fueling - Primary Open Loop" tables group and copy "Primary Open Loop Fueling" table by clicking "Edit"->"Copy Table" into the first cell of "Primary Open Loop Fueling" table on the tool.
-Click "Validate" button to make sure all is fine (validation is done on setting the table as default and saving it or on submitting the table so it's not required).
-Most likely the "Primary Open Loop Fueling" table will stay the same, so for auto-loading next time you can click on "Set Default" and save this table in a new file. If you do have another tune with a different "Primary Open Loop Fueling" table, you can click on "Clear" to clear out table, then paste data from second "Primary Open Loop Fueling" table, click on "Set Default" and save this table in a new file. To switch between different Primary Open Loop Fueling tables saved in files click on "Clear" to clear table, then click on "Load" to load data from file, then click on "Set Default" so that next time it will be loaded automatically.
-If you did log "Commanded Afr" then you must set the column name in settings screen while loading log file. If that column is empty then "Primary Open Loop Fueling" table is used and values are interpolated from table (much slower).
-Now you have two ways to proceed: 
+1. Do several 3rd or 4th gear WOT logs from 2000 rpm to redline, log "Throttle Angle %", "AFR Learning (LTFT)", "AFR Correction (STFT)", "MAF Voltage", "AFR" from Wideband O2 (unless your car O2 is WB), "Engine Speed", and "Engine Load". If your logging tool allows it, also log "Commanded Afr".
+
+2. If you have map switching option and log a single file with multiple maps then you must log "Commanded Afr" as there is no on-the-fly switching of "Primary Open Loop Fueling" table.
+
+3. Open your tune in RomRaider.
+
+4. Expand "Mass Airflow /Engine Load" tables group and copy "MAF Sensor Scaling" table by clicking "Edit"->"Copy Table" into the first cell of "Current MAF Scaling" table on the tool. If you copy MAF scaling from a vertically laid out table then use "Paste Vertical" right click menu option.
+
+5. If you did not log "Commanded Afr", click "POL Fueling" button to set open loop fueling data. 
+
+ * Open your tune in RomRaider.
+
+ * Expand "Fueling - Primary Open Loop" tables group and copy "Primary Open Loop Fueling" table by clicking "Edit"->"Copy Table" into the first cell of "Primary Open Loop Fueling" table on the tool.
+
+ * Click "Validate" button to make sure all is fine (validation is done on setting the table as default and saving it or on submitting the table so it's not required).
+
+ * Most likely the "Primary Open Loop Fueling" table will stay the same, so for auto-loading next time you can click on "Set Default" and save this table in a new file. If you do have another tune with a different "Primary Open Loop Fueling" table, you can click on "Clear" to clear out table, then paste data from second "Primary Open Loop Fueling" table, click on "Set Default" and save this table in a new file. To switch between different Primary Open Loop Fueling tables saved in files click on "Clear" to clear table, then click on "Load" to load data from file, then click on "Set Default" so that next time it will be loaded automatically.
+
+
+6. If you did log "Commanded Afr" then you must set the column name in settings screen while loading log file. If that column is empty then "Primary Open Loop Fueling" table is used and values are interpolated from table (much slower).
+
+7. Now you have two ways to proceed: 
 If you have saved data from previous run and would like to see the graphs or modify some data manually you can load that run using "Load" button.
 If you just have log file(s) (make sure that log starts with column headers) with WOT pulls, then click on "Load Log" button, select your log file with WOT runs, select asked columns from log file AND set desired filters values. Please pay attention to filters on some columns to filter out noisy data. Once the log file is processed you should see WOT pull tables on the tool populated with data. If you have more log files just repeat this procedure until all 12 tables are loaded.
 Maf Voltage Minimum - this filter will throw away all data rows from log file where MAFV is below the specified value.
@@ -106,10 +117,15 @@ BE CAREFULL not to smooth too much or you will end up making your MAF scaling wo
 In addition, you can manually smooth values by either dragging the smoothed curve slope line's point or by applying custom +/- value to the highlighted cells using buttons on the left from the result table. Keep in mind that selection of all cells will raise or lower the whole curve. Thus you can raise certain parts of the curve by selecting appropriate cells.
 Finally, there is a compare screen. You copy original MAF scaling and the new MAF scaling and see change % difference. You can also manually alter change % difference if you feel it's needed and it will modify you new MAF scaling.
 Once you have smoothed the data to your liking, copy the data to your "MAF Sensor Scaling" table.
-Once you have copied your new MAF scaling values from the result table to your ROM, save a new ROM with the changes made.
-Flash the modified ROM to your ECU and do another set of WOT logs.
-If you do 6 or so WOT pulls each time, you should be able to get your OL MAF scaling to under 2-3% (use "AFR Error" scattered plot for visualization) within a couple of revisions. It will take many more revisions if you only do 1 or 2 WOT pulls at a time.
-More info can be found here
+
+8. Once you have copied your new MAF scaling values from the result table to your ROM, save a new ROM with the changes made.
+
+9. Flash the modified ROM to your ECU and do another set of WOT logs.
+
+10. If you do 6 or so WOT pulls each time, you should be able to get your OL MAF scaling to under 2-3% (use "AFR Error" scattered plot for visualization) within a couple of revisions. It will take many more revisions if you only do 1 or 2 WOT pulls at a time.
+
+
+More info can be found 
 
 #### Closed Loop
 #### Closed Loop

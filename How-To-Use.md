@@ -136,21 +136,21 @@ _Note:
 
     Since the MAF curve is non-linear you see that the slope of the curve changes as you move along it.
 
-   * All smoothing changes are immediate and can be seen on the smoothing graph.
+    * All smoothing changes are immediate and can be seen on the smoothing graph.
 
-   * If you have overdone smoothing, simply click on "Reset" button to set the smoothed curve back to corrected curve.
+    * If you have overdone smoothing, simply click on "Reset" button to set the smoothed curve back to corrected curve.
 
-   * You can apply smoothing by selecting the cells in MAF scaling table and the smoothing degree and then clicking "Apply" button. Smoothing degree is simply a moving window size where 3 - uses 1 cell to left and right, 5 - uses 2 cells to left and right, and 7 - uses 3 cells to left and right.
+    * You can apply smoothing by selecting the cells in MAF scaling table and the smoothing degree and then clicking "Apply" button. Smoothing degree is simply a moving window size where 3 - uses 1 cell to left and right, 5 - uses 2 cells to left and right, and 7 - uses 3 cells to left and right.
 
-   * Please note that due to how smoothing algorithm works one, two, or three (depending on smoothing degree you chose) the first cells and last cell will not get modified. You can raise/lower those manually if needed by the same value the cell after or cell before was modified.
+    * Please note that due to how smoothing algorithm works one, two, or three (depending on smoothing degree you chose) the first cells and last cell will not get modified. You can raise/lower those manually if needed by the same value the cell after or cell before was modified.
 
-   * BE CAREFULL not to smooth too much or you will end up making your MAF scaling worse. General suggestion is to apply either degree "3" or "5" once.
+    * BE CAREFULL not to smooth too much or you will end up making your MAF scaling worse. General suggestion is to apply either degree "3" or "5" once.
 
-   * In addition, you can manually smooth values by either dragging the smoothed curve slope line's point or by applying custom +/- value to the highlighted cells using buttons on the left from the result table. Keep in mind that selection of all cells will raise or lower the whole curve. Thus you can raise certain parts of the curve by selecting appropriate cells.
+    * In addition, you can manually smooth values by either dragging the smoothed curve slope line's point or by applying custom +/- value to the highlighted cells using buttons on the left from the result table. Keep in mind that selection of all cells will raise or lower the whole curve. Thus you can raise certain parts of the curve by selecting appropriate cells.
 
-   * Finally, there is a compare screen. You copy original MAF scaling and the new MAF scaling and see change % difference. You can also manually alter change % difference if you feel it's needed and it will modify you new MAF scaling.
+    * Finally, there is a compare screen. You copy original MAF scaling and the new MAF scaling and see change % difference. You can also manually alter change % difference if you feel it's needed and it will modify you new MAF scaling.
 
-   * Once you have smoothed the data to your liking, copy the data to your "MAF Sensor Scaling" table.
+    * Once you have smoothed the data to your liking, copy the data to your "MAF Sensor Scaling" table.
 
 8. Once you have copied your new MAF scaling values from the result table to your ROM, save a new ROM with the changes made.
 

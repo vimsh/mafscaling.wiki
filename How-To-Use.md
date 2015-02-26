@@ -217,7 +217,6 @@ _use right mouse button click to see the menu of available actions on tables._
 
 _for quick selection of cells in a table click on the first cell, hold shift key and click on the last cell; all the cells in between will be highlighted._
 
-**This screen is the same as the screen for Open Loop**
 ![](http://i846.photobucket.com/albums/ab23/vladimsh/ol.png)
 
 
@@ -253,22 +252,12 @@ _for quick selection of cells in a table click on the first cell, hold shift key
 
  * If you just log file(s) (make sure that log starts with column headers) then click on "Load Log" button, select your log file, select asked columns from log file AND set desired filters values. Please pay attention to filters on some columns to filter out noisy data. Once the log file is processed you should see closed loop data populated in the table. Repeat this procedure to load more log files - the data will be appended to the table.
 
--==========================================
+7. At this point you can save all the input data for future reference or re-scaling by clicking on "Save" button at the top bar.
 
-  * Maf Voltage Minimum - this filter will throw away all data rows from log file where MAFV is below the specified value.
+8. Click on "GO" button at the top bar right corner to generate AFR data table and corrected MAF curve.
 
-  * WOT Stationary Point - this filter will throw away all data rows from log file where specified column (Throttle Angle, Accel Pedal Angle, or other) value is below the specified value.
+9. Click on the "Chart" tab to see MAF corrected curve.
 
-  * AFR Error +/- % Value - this filter will throw away all data rows from log file where calculated AFR Error % is greater than or less than specified deviation % value.
-
-  * Min WOT Enrichment - this is an override for values in Primary Open Loop Fueling table that exceed specified value. Some ROMs have "Minimum Primary Open Loop Enrichment (Throttle)" table which specifies minimum enrichment based on throttle position. Since this is a WOT MAF tool you should set this override to the value in that table set for the maximum throttle position. If your ROM does not have this table keep this value above 16
-
-  * OL/CL Transition - Number of Rows to Skip - this option may be used because some rows at the start and end of WOT may be incorrect due to variable WB delay.
-
-
-8. At this point you can save all the input data for future reference or re-scaling by clicking on "Save" button at the top bar.
-
-9. Click on "GO" button at the top bar right corner to generate corrected MAF curve. The "Chart" tab will open once data is processed.
 
 _**Chart Tab**_
 
@@ -282,23 +271,29 @@ _hover mouse over a point to see point values for x/y axes._
 
 _use left mouse button click-and-drag a curve point to move that point up/down (enabled for smoothing chart only)._
 
-
+**This screen is the same as the screen for Open Loop**
 ![](http://i846.photobucket.com/albums/ab23/vladimsh/OL.png)
 
 
-1. You can click on "MafV/RPM" checkbox to view MAF Voltage change over RPM change.
+1. You can click on "dV/dt" checkbox to view dV/dt scatter plot over time.
 
-2. You can click on "AFR Error" checkbox to view AFR Error % placement (scaling is on the right hand side).
+2. You can click on "IAT" checkbox to view IAT scatter plot over time.
 
-3. You can click on "Current" checkbox to view current MAF curve pasted into input "Current MAF Scaling" table on the "Data" tab.
+3. You can click on "Trims/RPM" checkbox to view trims change over RPM change and the trend line.
 
-4. You can click on "Corrected" checkbox to view corrected MAF curve generated based on the WOT pulls.
+4. You can click on "Mean/Mode" checkbox to view trims change over Maf Voltage change and the Mean and Mode curves.
 
-5. You can click on "Smoothed" checkbox to view smoothed MAF curve. Keep in mind that initially this curve is the same as corrected curve. It will change if you apply smoothing and/or manual correction(s).
+5. You can click on "Total Correction" checkbox to view Total Correction % placement (scaling is on the right hand side).
 
-6. Resulting MAF Scaling table is at the bottom of the Chart Tab screen.
- 
-7. This is where you have now two ways to proceed: 
+6. You can click on "Current" checkbox to view current MAF curve pasted into input "Current MAF Scaling" table on the "Data" tab.
+
+7. You can click on "Corrected" checkbox to view corrected MAF curve generated based on the CL data.
+
+8. You can click on "Smoothed" checkbox to view smoothed MAF curve. Keep in mind that initially this curve is the same as corrected curve. It will change if you apply smoothing and/or manual correction(s).
+
+9. Resulting MAF Scaling table is at the bottom of the Chart Tab screen.
+
+10. This is where you have now two ways to proceed: 
 
  * quick - straight values copy 
 
@@ -328,12 +323,9 @@ _use left mouse button click-and-drag a curve point to move that point up/down (
 
     * Once you have smoothed the data to your liking, copy the data to your "MAF Sensor Scaling" table.
 
-8. Once you have copied your new MAF scaling values from the result table to your ROM, save a new ROM with the changes made.
+11. Once you have copied your new MAF scaling values from the result table to your ROM, save a new ROM with the changes made.
 
-9. Flash the modified ROM to your ECU and do another set of WOT logs.
-
-10. If you do 6 or so WOT pulls each time, you should be able to get your OL MAF scaling to under 2-3% (use "AFR Error" scattered plot for visualization) within a couple of revisions. It will take many more revisions if you only do 1 or 2 WOT pulls at a time.
-
+12. Flash the modified ROM to your ECU and do another set of logs.
 
 
 More info can be found **[here](http://forums.nasioc.com/forums/showthread.php?t=1427448&highlight=maf+scaling)**

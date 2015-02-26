@@ -65,8 +65,6 @@ _Note:
 
 ![](http://i846.photobucket.com/albums/ab23/vladimsh/ol.png)
 
-![](http://i846.photobucket.com/albums/ab23/vladimsh/OL.png)
-
 
 1. Do several 3rd or 4th gear WOT logs from 2000 rpm to redline, log "Throttle Angle %", "AFR Learning (LTFT)", "AFR Correction (STFT)", "MAF Voltage", "AFR" from Wideband O2 (unless your car O2 is WB), "Engine Speed", and "Engine Load". If your logging tool allows it, also log "Commanded Afr".
 
@@ -114,6 +112,10 @@ _**Chart Tab**_
 
 _Note:
      use mouse wheel to zoom in/out.     use Ctrl + left mouse button click to move the chart left/right/up/down (useful when chart is zoomed).     hover mouse over a point to see point values for x/y axes.     use left mouse button click-and-drag a curve point to move that point up/down (enabled for smoothing chart only)._
+
+
+![](http://i846.photobucket.com/albums/ab23/vladimsh/OL.png)
+
 
 1. You can click on "MafV/RPM" checkbox to view MAF Voltage change over RPM change.
 

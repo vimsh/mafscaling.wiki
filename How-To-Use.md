@@ -583,3 +583,69 @@ You can also look at the stats in 3D Chart (not always applicable)
 
 
 #### Log View
+
+**Credits:**
+
+This tool was initially pretty much aped after www.datazap.me which is an excellent web-based application. Unlike the latter though this tool is able to process larger files without need for an Internet connection.
+
+I have also added log replay functionality to help in analyzing the log data and visualizing data distribution by interpolating value from 3D table, highlighting cells used for value interpolation, and marking the most significant cell.
+
+
+**Logic:**
+
+The tool displays data in a table format, allows single column filtering, and displays data curves based on selected columns.
+
+**Usage:**
+
+1. Click on 'Load Log File' icon to load desired log file.
+
+2. To apply filter to one column at a time please select column and filter comparison, specify filter value, and click 'Set' button. In order to clear filter - clear filter value and click 'Set' button.
+
+3. Right-click on column header for sorting menu.
+
+4. Click on desired column header to display data curves or you can switch to column headers view and select columns from a list. Please note that curves are displayed based on filtered data set but disregards applied sorting.
+
+![](http://i846.photobucket.com/albums/ab23/vladimsh/mafscaling_howto/lv_plot.png)
+
+
+![](http://i846.photobucket.com/albums/ab23/vladimsh/mafscaling_howto/lv_hdr.png)
+
+5. Multiple column can be selected to display multiple curves.
+
+6. To zoom in the plot use mouse to select area from top-left to right-bottom by clicking and dragging the cursor.
+
+7. To zoom out the plot use mouse to select area from right to left by clicking and dragging the cursor.
+
+8. Use zoom to increase performance, when the plot is zoomed in the program works faster.
+
+9. If plot is zoomed in then adding or removing columns to plot do not automatically rescale the plot. So please zoom out first.
+
+10. Drag the splitter bar to increase/decrease the panels. You can also click on arrows on the left-hand side of the splitter bar to extend desired panel
+
+11. Log Replay:
+
+![](http://i846.photobucket.com/albums/ab23/vladimsh/mafscaling_howto/lv_play.png)
+
+ * Click on 'Log Replay to bring up the replay window.
+
+ * Select the X-Axis of the 3D table you're planning to use.
+
+ * Select the Y-Axis of the 3D table you're planning to use.
+
+ * If you have you can select the Data column from your log file which your 3D table represents (eg AFR column for Primary Open Loop Fueling table).
+
+ * Click 'New Play Table' button to open a new window and paste the 3D table into the first cell.
+Repeat the process if you'd like to use more than one table.
+Log replay starts from the current cell in the table and goes until the end of the file.
+If you want to replay just a specific area of the log file you can set start and/or end rows using left and right mouse click to set the markers:
+
+      * Left-click sets the first bar for the area.
+
+      * If you don't want to run until the end of the file, right-click to set the second bar to indicate the end of replay area.
+
+ * The replay can be pretty slow when big log file is loaded. To speed up the replay you should zoom in the plot to the area you'd like to replay. You can also uncheck all the columns or those that you don't necessarily want to watch on the plot screen.
+
+
+You can also look at the log data in 3D Chart
+
+![](http://i846.photobucket.com/albums/ab23/vladimsh/mafscaling_howto/lv_3d.png)

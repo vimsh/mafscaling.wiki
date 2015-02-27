@@ -455,7 +455,95 @@ You can also look at suggested corrections in 3D Chart
 
 More info can be found **[here](http://forums.nasioc.com/forums/showthread.php?t=2228118)**
 
+
 #### MAF IAT Comp
+
+**Credits:**
+
+This tool addition is a port of Kodename47's spreadsheet.
+
+**Logic:**
+
+The tool is for adjusting MAF IAT Compensation table based on an adjustment which is calculated as a average between mean and mode of AFR correction values for a specific cell. 
+
+The correction will only be applied to cells where count of corrections is more than the cell hit count specified in settings. 
+
+_**The logic is as follow:**_
+
+Caclulate AFR error correction ratio for each row in a log as:
+
+      `CL corr = (100 + LTFT + STFT) / 100`
+
+      `OL corr = (AFR / ((100 - (LTFT + STFT)) / 100)) / Commanded AFR`
+
+Get per cell log data samples by finding nearest cell based on IAT and MAF. If sample set is less than the cell hit count - discard it.
+
+Calculate cell correction as:
+
+      `cell_corr = (corr_mean + corr_mode) / 2`
+
+Calculate new cell value as:
+
+ * Table values as ratio (EcuTek):
+
+      `new_val = cell_corr * orig_val`
+
+ * Table values as % from 100 (RomRaider):
+
+      `new_val = cell_corr * (100 + orig_val) - 100`
+
+
+_**Usage:**_
+
+You really need to nail MAF scaling first!
+
+_Note:_ 
+
+_Depending on what tuning program you use have a look at "MAF (IAT) Compensation" table and see in what units X-Axis (IAT) is defined in you will need to log in the same exactly units what the table X-Axis specifies._ 
+
+![](http://i846.photobucket.com/albums/ab23/vladimsh/mafscaling_howto/ic_main.png)
+
+
+1. Log "Time%", "Engine Speed", "Engine Load", "Throttle Angle %", "IAT" (see the note above), "AFR Learning (LTFT)", "AFR Correction (STFT)", "MAF Voltage", "Wideband AFR", "Mass Airflow", "CL/OL Status", and "Commanded AFR" if your logging tool has it.
+
+2. Open your tune in RomRaider.
+
+3. Expand "Mass Airflow /Engine Load" tables group and copy "MAF Compensation (IAT)" table by clicking "Edit"->"Copy Table" into the first cell of "Current MAF IAT compensation table" table on the tool.
+
+4. If you did not log "Commanded Afr", click "POL Fueling" button to set open loop fueling data. 
+
+ * Open your tune in RomRaider.
+
+ * Expand "Fueling - Primary Open Loop" tables group and copy "Primary Open Loop Fueling" table by clicking "Edit"->"Copy Table" into the first cell of "Primary Open Loop Fueling" table on the tool.
+
+ * Click "Validate" button to make sure all is fine (validation is done on setting the table as default and saving it or on submitting the table so it's not required).
+
+ * Most likely the "Primary Open Loop Fueling" table will stay the same, so for auto-loading next time you can click on "Set Default" and save this table in a new file. If you do have another tune with a different "Primary Open Loop Fueling" table, you can click on "Clear" to clear out table, then paste data from second "Primary Open Loop Fueling" table, click on "Set Default" and save this table in a new file. To switch between different Primary Open Loop Fueling tables saved in files click on "Clear" to clear table, then click on "Load" to load data from file, then click on "Set Default" so that next time it will be loaded automatically.
+
+5. Click on "Load Log" button, select your log file(s), select asked columns from log file AND set desired filters values. Once the log file is processed you should see data populated in the table with calculated AFR Correction and dV/dt. At this point you may review the charts of the data
+
+6. Click on "GO" button at the top bar right corner to generate new MAF IAT Compensation data table.
+
+7. Copy the data to your "MAF Compensation (IAT)" table.
+
+8. Once you have copied your new MAF IAT Compensation table values from the result table to your ROM, save a new ROM with the changes made.
+
+
+You can look at the Chart tab to see data correlation and suggested corrections
+
+![](http://i846.photobucket.com/albums/ab23/vladimsh/mafscaling_howto/ic_2d.png)
+
+You can also look at suggested corrections in 3D Chart
+
+![](http://i846.photobucket.com/albums/ab23/vladimsh/mafscaling_howto/ic_3d.png)
+
+
+More info can be found **[here](http://www.ft86club.com/forums/showpost.php?p=1790290&postcount=149)**
+
 #### MAF VE Calc
+
+
 #### Log Stats
+
+
 #### Log View

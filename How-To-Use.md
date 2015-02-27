@@ -56,7 +56,7 @@ You really need to nail CL portion of your MAF scaling first!
 
 _You may not nail the calibration in one shot, so rinse and repeat until you're happy with the scaling. Also, it is VERY important that you collect data at a constant temperature. If you collect data at 30F one day and then 60F next week, it will totally screw up the process._  
 
-_The below instructions are merely suggestions for ideal data collection. You _**can**_ use single log file for Open Loop and Close Loop MAF scaling as long as you apply filters properly to filter out bad data such idle, tip-in, OL/CL and CL/OL transitions, etc (tweak the defaults as needed)._  
+_The below instructions are merely suggestions for ideal data collection. You **can** use single log file for Open Loop and Close Loop MAF scaling as long as you apply filters properly to filter out bad data such idle, tip-in, OL/CL and CL/OL transitions, etc (tweak the defaults as needed)._  
 
 _**Data Tab**_
 
@@ -209,7 +209,7 @@ Also, please note that collected data and correction applied may be greater than
 
 _You may not nail the calibration in one shot, so rinse and repeat until you're happy with the scaling. Also, it is VERY important that you collect data at a constant temperature. If you collect data at 30F one day and then 60F next week, it will totally screw up the process._  
 
-_The below instructions are merely suggestions for ideal data collection. You _**can**_ use single log file for Open Loop and Close Loop MAF scaling as long as you apply filters properly to filter out bad data such idle, tip-in, OL/CL and CL/OL transitions, etc (tweak the defaults as needed)._  
+_The below instructions are merely suggestions for ideal data collection. You **can** use single log file for Open Loop and Close Loop MAF scaling as long as you apply filters properly to filter out bad data such idle, tip-in, OL/CL and CL/OL transitions, etc (tweak the defaults as needed)._  
 
 _**Data Tab**_
 

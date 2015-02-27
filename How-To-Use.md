@@ -68,7 +68,7 @@ _for quick selection of cells in a table click on the first cell, hold shift key
 
 
 
-![](http://i846.photobucket.com/albums/ab23/vladimsh/ol.png)
+![](http://i846.photobucket.com/albums/ab23/vladimsh/mafscaling_howto/ol.png)
 
 
 1. Do several 3rd or 4th gear WOT logs from 2000 rpm to redline, log "Throttle Angle %", "AFR Learning (LTFT)", "AFR Correction (STFT)", "MAF Voltage", "AFR" from Wideband O2 (unless your car O2 is WB), "Engine Speed", and "Engine Load (g/rev)". If your logging tool allows it, also log "Commanded Afr".
@@ -126,7 +126,7 @@ _hover mouse over a point to see point values for x/y axes._
 _use left mouse button click-and-drag a curve point to move that point up/down (enabled for smoothing chart only)._
 
 
-![](http://i846.photobucket.com/albums/ab23/vladimsh/OL.png)
+![](http://i846.photobucket.com/albums/ab23/vladimsh/mafscaling_howto/OL.png)
 
 
 1. You can click on "MafV/RPM" checkbox to view MAF Voltage change over RPM change.
@@ -219,7 +219,7 @@ _use right mouse button click to see the menu of available actions on tables._
 
 _for quick selection of cells in a table click on the first cell, hold shift key and click on the last cell; all the cells in between will be highlighted._
 
-![](http://i846.photobucket.com/albums/ab23/vladimsh/ol.png)
+![](http://i846.photobucket.com/albums/ab23/vladimsh/mafscaling_howto/cl.png)
 
 
 1. Go for a drive to ensure car as it normal operating temp (5 minute drive should be fine in warm areas, longer for colder areas).
@@ -274,7 +274,7 @@ _hover mouse over a point to see point values for x/y axes._
 _use left mouse button click-and-drag a curve point to move that point up/down (enabled for smoothing chart only)._
 
 **This screen is the same as the screen for Open Loop**
-![](http://i846.photobucket.com/albums/ab23/vladimsh/OL.png)
+![](http://i846.photobucket.com/albums/ab23/vladimsh/mafscaling_howto/OL.png)
 
 
 1. You can click on "dV/dt" checkbox to view dV/dt scatter plot over time.
@@ -355,7 +355,7 @@ After the new MAF Voltage values are calculated, for each MAF Voltage cell a new
 
 **Usage:**
 
-![](http://i846.photobucket.com/albums/ab23/vladimsh/rescale.png)
+![](http://i846.photobucket.com/albums/ab23/vladimsh/mafscaling_howto/rescale.png)
 
 1. Put the new maximum desired voltage into the text box.
 
@@ -385,7 +385,7 @@ The tool is for adjusting Load Compensation table based on an adjustment which i
 
 The correction will only be applied to cells where count of corrections is more than the cell hit count specified in settings. 
 
-**_The logic is as follow: _**
+**_The logic is as follow:_**
 
 Caclulate AFR error % for each row in a log as:
 
@@ -406,11 +406,11 @@ Calculate correction for cell as:
 
 Calculate new cell value as:
 
-    Table values as ratio (EcuTek):
+* Table values as ratio (EcuTek):
 
       `new_val = cell_corr * orig_val`
 
-    Table values as % from 100 (RomRaider):
+* Table values as % from 100 (RomRaider):
 
       `new_val = cell_corr * (100 + orig_val) - 100`
 
@@ -423,9 +423,11 @@ _Note:_
 
 _Depending on what tuning program you use have a look at "Engine Load Compensation" table and see what X-Axis is defined in and units (eg "Manifold Absolute Pressure (Bar)" or "Manifold Relative Pressure (psi sea level)") you will need to log exactly what the table X-Axis specifies._ 
 
-       Eg people with OP2 and using RomRaider would have to log MRP (psi relative sea level):
+   _Eg people with OP2 and using RomRaider would have to log MRP (psi relative sea level):_
  
           `scalingrpn = x,760,-,0.01933677,*`
+
+
 
 
 1. Log "Time%", "Engine Speed", "Throttle Angle %", "IAT", "AFR Learning (LTFT)", "AFR Correction (STFT)", "MAF Voltage", "AFR Stock Sensor", and "Manifold Pressure" (see the note above).

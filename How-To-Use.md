@@ -545,5 +545,41 @@ More info can be found **[here](http://www.ft86club.com/forums/showpost.php?p=17
 
 #### Log Stats
 
+**Credits:**
+
+This tool was done based on screenshot from BrzEdit Log Viewer.
+
+**Logic:**
+
+The tool is to help in analyzing the log data and visualizing data distribution by applying different statistics methods and filters.
+
+**Usage:**
+
+![](http://i846.photobucket.com/albums/ab23/vladimsh/mafscaling_howto/ls_main.png)
+
+1. Select log file to be analyzed.
+
+2. Select X-Axis column from available columns in log file (eg Engine Load).
+
+3. Select Y-Axis column from available columns in log file (eg Engine Speed).
+
+4. Select Data column to be analyzed from available columns in log file (eg AFR).
+
+5. Set X-Axis rounding - 'step' (eg 0.1 for Engine Load) or set the fixed scaling values for X-Axis column (please note that setting step takes priority over fixed scale values).
+
+![](http://i846.photobucket.com/albums/ab23/vladimsh/mafscaling_howto/ls_axes.png)
+
+6. Set Y-Axis rounding - 'step' (eg 200 for Engine Speed) or set the fixed scaling values for Y-Axis column (please note that setting step takes priority over fixed scale values).
+
+7. Select statistics method for analyzes (eg Mean).
+
+8. Optionally set the filter(s) columns, comparison method, and value to be compared against. Please note that the row log data value for Data column will be compared against the filter. Also note that for equality the Data column values are rounded to the same number of decimal points as the filter input value.
+
+9. Click on 'GO' button.
+
+You can also look at the stats in 3D Chart (not always applicable)
+
+![](http://i846.photobucket.com/albums/ab23/vladimsh/mafscaling_howto/ls_chart.png)
+
 
 #### Log View

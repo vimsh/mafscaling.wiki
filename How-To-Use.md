@@ -372,6 +372,78 @@ After the new MAF Voltage values are calculated, for each MAF Voltage cell a new
 7. Flash the modified ROM to your ECU.
 
 #### Load Comp
+
+**Credits:**
+
+This tool addition was requested by Kodename47 and is based on his tweaks to Airboy's Load Comp spreadsheet.
+
+The tool should work for Load Comp table tuning based on Manifold Pressure as well as Per-Cylinder Compensation based on Injector Pulse Width as long as proper params are logged in proper units (see the note in Usage section).
+
+**Logic:**
+
+The tool is for adjusting Load Compensation table based on an adjustment which is calculated as a average between mean and mode of AFR error % values for a specific cell. 
+
+The correction will only be applied to cells where count of corrections is more than the cell hit count specified in settings. 
+
+**_The logic is as follow: _**
+
+Caclulate AFR error % for each row in a log as:
+
+`AFR error % = LTFT + STFT`
+
+
+Get per cell log data samples by finding nearest cell based on RPM and Manifold Pressure. If sample set is less than the cell hit count - discard it.
+
+For each sample set with count more than the specified cell hit count calculate mean value and mode value for AFR error %.
+
+Calculate AFR error% for cell as:
+
+`cell_error = (err_mean + err_mode) / 2`
+
+Calculate correction for cell as:
+
+`cell_corr = 1 + cell_error/100`
+
+Calculate new cell value as:
+
+    Table values as ratio (EcuTek):
+
+      `new_val = cell_corr * orig_val`
+
+    Table values as % from 100 (RomRaider):
+
+      `new_val = cell_corr * (100 + orig_val) - 100`
+
+
+**Usage:**
+
+You really need to nail MAF scaling first!  
+
+_Note:_
+
+_Depending on what tuning program you use have a look at "Engine Load Compensation" table and see what X-Axis is defined in and units (eg "Manifold Absolute Pressure (Bar)" or "Manifold Relative Pressure (psi sea level)") you will need to log exactly what the table X-Axis specifies._ 
+
+       Eg people with OP2 and using RomRaider would have to log MRP (psi relative sea level):
+ 
+          `scalingrpn = x,760,-,0.01933677,*`
+
+
+1. Log "Time%", "Engine Speed", "Throttle Angle %", "IAT", "AFR Learning (LTFT)", "AFR Correction (STFT)", "MAF Voltage", "AFR Stock Sensor", and "Manifold Pressure" (see the note above).
+
+2. Open your tune in RomRaider.
+
+3. Expand "Mass Airflow /Engine Load" tables group and copy "Engine Load Compensation (MP)" table by clicking "Edit"->"Copy Table" into the first cell of "Current MP table" table on the tool.
+
+4. Click on "Load Log" button, select your log file(s), select asked columns from log file AND set desired filters values. Once the log file is processed you should see data populated in the table with calculated total trims and dV/dt. At this point you may review the charts of the data
+
+5. Click on "GO" button at the top bar right corner to generate new Load Compensation data table.
+
+6. Copy the data to your "Engine Load Compensation (MP)" table.
+
+7. Once you have copied your new Load Compensation table values from the result table to your ROM, save a new ROM with the changes made.
+
+More info can be found **[here](http://forums.nasioc.com/forums/showthread.php?t=2228118)**
+
 #### MAF IAT Comp
 #### MAF VE Calc
 #### Log Stats

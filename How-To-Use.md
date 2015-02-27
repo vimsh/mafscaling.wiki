@@ -427,7 +427,7 @@ _Depending on what tuning program you use have a look at "Engine Load Compensati
  
           `scalingrpn = x,760,-,0.01933677,*`
 
-
+![](http://i846.photobucket.com/albums/ab23/vladimsh/mafscaling_howto/lc_main.png)
 
 
 1. Log "Time%", "Engine Speed", "Throttle Angle %", "IAT", "AFR Learning (LTFT)", "AFR Correction (STFT)", "MAF Voltage", "AFR Stock Sensor", and "Manifold Pressure" (see the note above).
@@ -443,6 +443,15 @@ _Depending on what tuning program you use have a look at "Engine Load Compensati
 6. Copy the data to your "Engine Load Compensation (MP)" table.
 
 7. Once you have copied your new Load Compensation table values from the result table to your ROM, save a new ROM with the changes made.
+
+You can look at the Chart tab to see data correlation and suggested corrections
+
+![](http://i846.photobucket.com/albums/ab23/vladimsh/mafscaling_howto/lc_2d.png)
+
+You can also look at suggested corrections in 3D Chart
+
+![](http://i846.photobucket.com/albums/ab23/vladimsh/mafscaling_howto/lc_3d.png)
+
 
 More info can be found **[here](http://forums.nasioc.com/forums/showthread.php?t=2228118)**
 

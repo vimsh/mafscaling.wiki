@@ -665,9 +665,9 @@ You can also look at the stats in 3D Chart (not always applicable)
 
 **Credits:**
 
-This tool was initially pretty much aped after www.datazap.me which is an excellent web-based application. Unlike the latter though this tool is able to process larger files without need for an Internet connection.
+This tool was initially aped after www.datazap.me which is an excellent web-based application. The reasons for its development were to be able to look at logs without a need for an internet connection and be able to process fairly large files (OP2 files can be pretty large, eg 8Mb for 20 mins).
 
-I have also added log replay functionality to help in analyzing the log data and visualizing data distribution by interpolating value from 3D table, highlighting cells used for value interpolation, and marking the most significant cell.
+A log replay functionality (map tracing) was added to help in analyzing the log data and visualizing data distribution by interpolating value from 3D table, highlighting cells used for value interpolation, and marking the most significant cell.
 
 
 **Logic:**

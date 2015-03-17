@@ -181,6 +181,8 @@ _use left mouse button click-and-drag a curve point to move that point up/down (
 More info can be found **[here](http://forums.nasioc.com/forums/showthread.php?t=1427448&highlight=maf+scaling)**
 
 
+
+
 #### Closed Loop
 
 **Credits:**
@@ -583,6 +585,39 @@ For AFR the new VE table value for the cell is set as original cell value + adju
 
 
 **Usage:**
+
+You really need to nail MAF scaling first!
+
+1. Log "Engine Speed", "Throttle Angle %", "Manifold Pressure", "IAT", "Wideband AFR" and/or "Stock AFR" (CL/OL), "Mass Airflow", "Final Fueling Base", "Volumetric Efficiency", and "CL/OL Status".
+
+2. Open your tune in RomRaider/Cobb AP and copy your current VE table into the first cell of "Current VE table" table on the tool.
+
+3. Click on "Load Log" button, select your log file(s), select asked columns from log file AND set desired filters values. If the tool you're planning to use is AFR Tuner, select "Open Loop" or "Closed Loop" from the drop down at the top of the screen. Once the log file is processed you should see data populated in the table.
+
+![](http://i846.photobucket.com/albums/ab23/vladimsh/mafscaling_howto/ve_load_log.png)
+
+4. Select SD implementation you have from the drop down menu.
+
+5. Select logged Manifold Pressure and units.
+
+6. Select if you want to build SD correction based on MAF (MAF BUilder) or based on AFR (AFR Tuner).
+
+![](http://i846.photobucket.com/albums/ab23/vladimsh/mafscaling_howto/ve_settings.png)
+
+7. Click on "GO" button at the top bar right corner to generate new VE table data.
+
+8. Copy the data to your SD table.
+
+9. Once you have copied your new VE table values from the result table to your ROM, save a new ROM with the changes made.
+
+![](http://i846.photobucket.com/albums/ab23/vladimsh/mafscaling_howto/ve_result.png)
+
+![](http://i846.photobucket.com/albums/ab23/vladimsh/mafscaling_howto/ve_2d.png)
+
+![](http://i846.photobucket.com/albums/ab23/vladimsh/mafscaling_howto/ve_3d.png)
+
+
+More info can be found **[here](http://www.romraider.com/forum/viewtopic.php?f=32&t=8080)**
 
 
 

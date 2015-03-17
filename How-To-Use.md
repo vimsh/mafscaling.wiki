@@ -542,6 +542,50 @@ More info can be found **[here](http://www.ft86club.com/forums/showpost.php?p=17
 
 #### MAF VE Calc
 
+**Credits:**
+
+This tool is a port of Merp's 32-Bit Speed Density Map Builder spreadsheet which is used to build a VE base map using your current MAF.
+A special 'thank you' to 04ssti for testing this. 
+
+There are essentially two main functions selectable via a drop down list:
+
+* MAF Builder - used to build Speed Density map based on your existing well working MAF scale by having your tune in MAF/SD mode
+
+* AFR Tuner - used to fine-tune existing SD table based on AFR. 'Closed Loop' or 'Open Loop' tuning can be selected when loading a log file
+
+**Logic:**
+
+The tool is for adjusting Speed Density VE table based on an adjustment which is calculated as a average of corrections for a specific table cell.
+
+The correction will only be applied to cells where count of corrections is more than the cell hit count specified in settings.
+
+_The logic is as follow:_
+
+Get per cell log data samples by finding nearest cell based on RPM and Manifold Pressure. If sample set is less than the cell hit count - discard it.
+
+For each sample set with count more than the specified cell hit count calculate average error % value .
+
+Error % for MAF Builder:
+
+`error % = (SD - MAF) / MAF) * 100`
+
+Error % for AFR Tuner:
+
+* For Open Loop
+`error % = (AFR - FFB) / FFB) * 100`
+
+* For Closed Loop:
+`error % = (AFR - FFB) / FFB) * 100`
+
+For MAF the new VE table value for the cell is set as original cell value - adjustment.
+
+For AFR the new VE table value for the cell is set as original cell value + adjustment.
+
+
+**Usage:**
+
+
+
 
 #### Log Stats
 

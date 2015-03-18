@@ -15,7 +15,7 @@
 
 7. **[Log Stats](How-To-Use#log-stats)** - used to analyse ECU log by calculating statistics (on specified Data column of a log file) over specified X/Y axes (specified as any column of a log file). The axes values can be specified as a step or fixed axes. The stats will be calculated on Data column after all filters (if specified) are applied to the log file data. The result data is presented as a table and 3D plot.
 
-8. **[Log View](How-To-Use#log-view)** - used to display log data in a table and as 2D and 3D plots. A single filter can be applied to the data to be displayed. The tool also allows to set markers for desired area and replay the log data over specified tables. While replaying, the tool allows to mark the cells which are used for current value calculation, mark the most significant cell, show current value by placing dot over the tables cells, trace the current value change as a line.
+8. **[Log View](How-To-Use#log-view)** - used to display log data in a table and as 2D and 3D plots and map tracing. A single filter can be applied to the data to be displayed. The tool also allows to set markers for desired area and replay the log data over specified tables (map tracing). While replaying, the tool allows to mark the cells which are used for current value calculation, mark the most significant cell, show current value by placing dot over the tables cells, trace the current value change as a line.
 
 Please always check Usage Tab for the tool you're planning to use.
 

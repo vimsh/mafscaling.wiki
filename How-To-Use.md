@@ -145,7 +145,7 @@ _use left mouse button click-and-drag a curve point to move that point up/down (
 
  * quick - straight values copy 
 
-   * Simply copy the newly generated "Airflow (g/s)" values from results table into the "MAF Sensor Scaling" table in your tuning tool (eg RomRaider). If your table has a vertical layout, use "Copy Vertical" from right-click menu
+   * Simply copy the newly generated "Airflow (g/s)" values from results table into the "MAF Sensor Scaling" table in your tuning tool (eg RomRaider). If your table has a vertical layout, use "Copy Vertical" from right-click menu.
 
  * slow (optional) - apply smoothing or manual changes. To apply smoothing to the Corrected Maf Scaling curve or to make manual changes (only for people who really know what they are doing!!!) click on "Smoothing" checkbox. The chart view will display Smoothed Maf curve(blue) together with Current MAF curve slope line(red) and the Smoothed MAF curve slope line(green). At the bottom of the screen there is resulting MAF scaling table with controls that allow making changes to the table (and thus the MAF curve). Row 1 of the result table corresponds to "MAF Sensor (volts)" and row 2 of the "Smoothing" tab corresponds to "Airflow (g/s)".
 
@@ -169,7 +169,7 @@ _use left mouse button click-and-drag a curve point to move that point up/down (
 
     * Finally, there is a compare screen. You copy original MAF scaling and the new MAF scaling and see change % difference. You can also manually alter change % difference if you feel it's needed and it will modify you new MAF scaling.
 
-    * Once you have smoothed the data to your liking, copy the data to your "MAF Sensor Scaling" table. If your table has a vertical layout, use "Copy Vertical" from right-click menu
+    * Once you have smoothed the data to your liking, copy the data to your "MAF Sensor Scaling" table. If your table has a vertical layout, use "Copy Vertical" from right-click menu.
 
 8. Once you have copied your new MAF scaling values from the result table to your ROM, save a new ROM with the changes made.
 
@@ -325,7 +325,7 @@ _use left mouse button click-and-drag a curve point to move that point up/down (
 
     * Finally, there is a compare screen. You copy original MAF scaling and the new MAF scaling and see change % difference. You can also manually alter change % difference if you feel it's needed and it will modify you new MAF scaling.
 
-    * Once you have smoothed the data to your liking, copy the data to your "MAF Sensor Scaling" table. If your table has a vertical layout, use "Copy Vertical" from right-click menu
+    * Once you have smoothed the data to your liking, copy the data to your "MAF Sensor Scaling" table. If your table has a vertical layout, use "Copy Vertical" from right-click menu.
 
 11. Once you have copied your new MAF scaling values from the result table to your ROM, save a new ROM with the changes made.
 

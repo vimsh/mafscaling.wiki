@@ -119,7 +119,7 @@ _Note:_
 
 _use mouse wheel to zoom in/out._
 
-_use Ctrl + left mouse button click to move the chart left/right/up/down (useful when chart is zoomed)._
+_use Ctrl + left mouse button click or keyboard arrow keys to move the chart left/right/up/down (useful when chart is zoomed)._
  
 _hover mouse over a point to see point values for x/y axes._
 
@@ -269,7 +269,7 @@ _Note:_
 
 _use mouse wheel to zoom in/out._
 
-_use Ctrl + left mouse button click to move the chart left/right/up/down (useful when chart is zoomed)._
+_use Ctrl + left mouse button click or keyboard arrow keys to move the chart left/right/up/down (useful when chart is zoomed)._
  
 _hover mouse over a point to see point values for x/y axes._
 
@@ -665,9 +665,11 @@ You can also look at the stats in 3D Chart (not always applicable)
 
 **Credits:**
 
-This tool was initially aped after www.datazap.me which is an excellent web-based application. The reasons for its development were to be able to look at logs without a need for an internet connection and be able to process fairly large files (OP2 files can be pretty large, eg 8Mb for 20 mins).
+The 'Data' tab was initially aped after www.datazap.me which is an excellent web-based application. The reasons for its development were to be able to look at logs without a need for an internet connection and be able to process fairly large files (OP2 files can be pretty large, eg 8Mb for 20 mins).
 
-A log replay functionality (map tracing) was added to help in analyzing the log data and visualizing data distribution by interpolating value from 3D table, highlighting cells used for value interpolation, and marking the most significant cell.
+The 'Log Replay' functionality (map tracing) was added to help in analyzing the log data and visualizing data distribution by interpolating value from 3D table, highlighting cells used for value interpolation, and marking the most significant cell.
+
+The 'WOT Pulls' tab is added based on suggestion from covertrussian to be able to look at mutiple WOT pulls from the same or different files.
 
 
 **Logic:**
@@ -676,6 +678,8 @@ The tool displays data in a table format, allows single column filtering, and di
 
 **Usage:**
 
+**_Data Tab_**
+
 1. Click on 'Load Log File' icon to load desired log file.
 
 2. To apply filter to one column at a time please select column and filter comparison, specify filter value, and click 'Set' button. In order to clear filter - clear filter value and click 'Set' button.
@@ -683,11 +687,8 @@ The tool displays data in a table format, allows single column filtering, and di
 3. Right-click on column header for sorting menu.
 
 4. Click on desired column header to display data curves or you can switch to column headers view and select columns from a list. Please note that curves are displayed based on filtered data set but disregards applied sorting.
-
-![](http://i846.photobucket.com/albums/ab23/vladimsh/mafscaling_howto/lv_plot.png)
-
-
-![](http://i846.photobucket.com/albums/ab23/vladimsh/mafscaling_howto/lv_hdr.png)
+   ![](http://i846.photobucket.com/albums/ab23/vladimsh/mafscaling_howto/lv_plot.png)
+   ![](http://i846.photobucket.com/albums/ab23/vladimsh/mafscaling_howto/lv_hdr.png)
 
 5. Multiple column can be selected to display multiple curves.
 
@@ -702,8 +703,7 @@ The tool displays data in a table format, allows single column filtering, and di
 10. Drag the splitter bar to increase/decrease the panels. You can also click on arrows on the left-hand side of the splitter bar to extend desired panel
 
 11. Log Replay:
-
-![](http://i846.photobucket.com/albums/ab23/vladimsh/mafscaling_howto/lv_play.png)
+    ![](http://i846.photobucket.com/albums/ab23/vladimsh/mafscaling_howto/lv_play.png)
 
  * Click on 'Log Replay to bring up the replay window.
 
@@ -714,9 +714,12 @@ The tool displays data in a table format, allows single column filtering, and di
  * If you have you can select the Data column from your log file which your 3D table represents (eg AFR column for Primary Open Loop Fueling table).
 
  * Click 'New Play Table' button to open a new window and paste the 3D table into the first cell.
-Repeat the process if you'd like to use more than one table.
-Log replay starts from the current cell in the table and goes until the end of the file.
-If you want to replay just a specific area of the log file you can set start and/or end rows using left and right mouse click to set the markers:
+
+ * Repeat the process if you'd like to use more than one table.
+
+ * Log replay starts from the current cell in the table and goes until the end of the file.
+
+ * If you want to replay just a specific area of the log file you can set start and/or end rows using left and right mouse click to set the markers:
 
       * Left-click sets the first bar for the area.
 
@@ -724,7 +727,38 @@ If you want to replay just a specific area of the log file you can set start and
 
  * The replay can be pretty slow when big log file is loaded. To speed up the replay you should zoom in the plot to the area you'd like to replay. You can also uncheck all the columns or those that you don't necessarily want to watch on the plot screen.
 
+**_3D Chart_**
 
-You can also look at the log data in 3D Chart
+ * Click on 'X-Axis' to select X data column
 
-![](http://i846.photobucket.com/albums/ab23/vladimsh/mafscaling_howto/lv_3d.png)
+ * Click on 'Y-Axis' to select Y data column
+
+ * Click on 'Plots' to select data column(s) to be plotted against X/Y Axes
+
+ * Click on 'View' button to plot data
+
+   ![](http://i846.photobucket.com/albums/ab23/vladimsh/mafscaling_howto/lv_3d.png)
+
+**_WOT Pulls_**
+
+ * Click on 'Load Log' to load WOT pull data from one or more files.
+
+ * Select 'Engine Speed', 'Throttle Angle' columns and 'WOT stationary point' for your log file and click 'OK' button (you will need to do this for each file being loaded in case they have different headers).
+
+ * All pulls will appear on the left hand side of the split panel under their file name(s).
+
+ * Select the WOT pulls you would like to view/compare
+
+ * Select the curves to display
+
+ * Select the view mode:
+
+      * RPM - all data points are plotted in ascending order of corresponding RPM value for the same row.
+
+      * RPM (skip down spikes) - all data points are plotted in ascending order of corresponding RPM value for the same row, however while log data is processed processed all subsequent rows that have RPM value lower than the previous row will be skipped as RPM is expected to increase constantly during WOT.
+
+      * Time (RPM aligned) - all data points are plotted in ascending order of corresponding Time value for the same row, however the start of each curve is aligned by RPM - another words it starts at a time other curve(s) has(ve) reached RPM this curve starts at.
+
+ * click on 'View' button.
+
+   ![](http://i846.photobucket.com/albums/ab23/vladimsh/mafscaling_howto/lv_wp.png)

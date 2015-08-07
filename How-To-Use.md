@@ -761,7 +761,7 @@ The tool displays data in a table format, allows single column filtering, and di
 
  * click on 'View' button.
 
-   ![](http://i846.photobucket.com/albums/ab23/vladimsh/mafscaling_howto/lv_wp.png)
+   ![](http://i846.photobucket.com/albums/ab23/vladimsh/mafscaling_howto/lv_w.png)
 
 
 

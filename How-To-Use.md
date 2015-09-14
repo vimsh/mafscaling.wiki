@@ -577,7 +577,7 @@ Error % for AFR Tuner:
 `error % = (AFR - FFB) / FFB) * 100`
 
 * For Closed Loop:
-`error % = (AFR - FFB) / FFB) * 100`
+`error % = LTFT + STFT`
 
 For MAF the new VE table value for the cell is set as original cell value - adjustment.
 

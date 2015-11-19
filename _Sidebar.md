@@ -7,5 +7,6 @@
  * [[Load Comp|How-To-Use#load-comp]]
  * [[MAF IAT Comp|How-To-Use#maf-iat-comp]]
  * [[MAF VE Calc|How-To-Use#maf-ve-calc]]
+ * [[WOT Best VVT|How-To-Use#wot-best-vvt]]
  * [[Log Stats|How-To-Use#log-stats]]
  * [[Log View|How-To-Use#log-view]]

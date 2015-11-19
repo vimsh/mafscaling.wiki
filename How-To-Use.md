@@ -622,6 +622,104 @@ More info can be found **[here](http://www.romraider.com/forum/viewtopic.php?f=3
 
 
 
+#### WOT Best VVT
+
+**Credits:**
+
+This tool development as well as this usage guide has been driven by Kodename47. 
+
+
+**Logic:**
+
+Logged VVT angles are compared to volumetric efficiency of each WOT pull allowing changes to be made to VVT systems and compared for the best settings. The logged VVT with the best VE will be the ideal VVT setting.
+
+Logged intake air temperature, intake air volume, manifold absolute pressure and RPM are calculated to generate the volumetric efficiency.
+
+_VE calculations are as follow:_
+
+Temperature is in Fahrenheit, pressure is in Psi:
+
+`ve = (maf / ((map * 6894.76) / ((((iat - 32) / 1.8) + 273.15) * 287.05) * 1000)) / (121.9254 * rpm / 3456 * 0.0283 / 60) * 100`
+
+Temperature is in Fahrenheit, pressure is in Bar:
+
+`ve = (maf / ((map * 100000) / ((((iat - 32) / 1.8) + 273.15) * 287.05) * 1000)) / (121.9254 * rpm / 3456 * 0.0283 / 60) * 100`
+
+Temperature is in Fahrenheit, pressure is in kPa:
+`ve = (maf / ((map * 1000) / ((((iat - 32) / 1.8) + 273.15) * 287.05) * 1000)) / (121.9254 * rpm / 3456 * 0.0283 / 60) * 100`
+
+Temperature is in Celcius, pressure is in Psi:
+`ve = (maf / ((map * 6894.76) / ((iat + 273.15) * 287.05) * 1000)) / (121.9254 * rpm / 3456 * 0.0283 / 60) * 100`
+
+Temperature is in Celcius, pressure is in Bar:
+`ve = (maf / ((map * 100000) / ((iat + 273.15) * 287.05) * 1000)) / (121.9254 * rpm / 3456 * 0.0283 / 60) * 100`
+
+Temperature is in Celcius, pressure is in kPa:
+`ve = (maf / ((map * 1000) / ((iat + 273.15) * 287.05) * 1000)) / (121.9254 * rpm / 3456 * 0.0283 / 60 ) * 100`
+
+
+**Usage:**
+
+This can be used to view changes in both single and dual VVT engines. VVT2 is optional. If you have dual VVT but are only changing either intake or exhaust then VVT1 can be used for the tested system or both can be input for consistency for future use.
+
+
+_Log Parameters_
+
+* Throttle/Accelerator Angle
+
+* Engine Speed
+
+* VVT System #1 (Note: Use a log parameter that replicate the VVT table values, this may be different to actual VVT angle dependent on the system)
+
+* VVT System #2 (Optional)
+
+* Intake Air Temperature
+
+* Manifold Absolute Pressure
+
+* Mass Airflow
+
+
+_Data Tab_
+
+1. Copy your VVT table and paste into the RPM #1 column (RPM #2 optional). This will leave the RPM Y-Axis values. Click Save RPM Columns button if these will be used for all future uses of this tool.
+
+![](http://i846.photobucket.com/albums/ab23/vladimsh/mafscaling_howto/wot_best_vvt1.png)
+
+2. Click Load Log button and select log file. Select column headers from the log and set the parameters. Note that VVT System #2 is only required if values in RPM #2 column of the main screen.
+
+![](http://i846.photobucket.com/albums/ab23/vladimsh/mafscaling_howto/wot_best_vvt2.png)
+
+You can load multiple logs into one comparison, so click Load Log button again and repeat until all logs are loaded.
+
+3. Click GO button. The best VE at the RPM axis points are calculated and the corresponding VVT values from the logs are shown in the VVT1 and VVT2 columns.
+
+![](http://i846.photobucket.com/albums/ab23/vladimsh/mafscaling_howto/wot_best_vvt3.png)
+
+
+_Chart Tab_
+
+You can select/deselect viewed pulls using the tick boxes in the left column. Note that this does not affect calculations.VVT1 and VVT2 show the logged angles for the respective VVT system. The angles that correspond to the best VE are shown by the Best VVT line.
+
+The VE chart compares the VE for each pull and also shows the best VE line for reference.
+
+![](http://i846.photobucket.com/albums/ab23/vladimsh/mafscaling_howto/wot_best_vvt4.png)
+
+
+_3D Chart Tab_
+
+* X-Axis is RPM
+
+* Y-Axis is VE
+
+* Z-Axis is VVT Value
+
+Select individual pull from the drop down menu Click on 'View' button to plot data
+
+![](http://i846.photobucket.com/albums/ab23/vladimsh/mafscaling_howto/wot_best_vvt5.png)
+
+
+
 #### Log Stats
 
 **Credits:**

@@ -429,6 +429,8 @@ _Depending on what tuning program you use have a look at "Engine Load Compensati
  
           `scalingrpn = x,760,-,0.01933677,*`
 
+_**If you are using Manifold Relative Pressure and you are above sea level - you will need to make correction to the values in the log file as program currently doesn't encounter for that: mrp = mrp + YourAtmPressure - 14.7**_
+
 ![](http://i846.photobucket.com/albums/ab23/vladimsh/mafscaling_howto/lc_main.png)
 
 
@@ -860,7 +862,5 @@ The tool displays data in a table format, allows single column filtering, and di
  * click on 'View' button.
 
    ![](http://i846.photobucket.com/albums/ab23/vladimsh/mafscaling_howto/lv_w.png)
-
-
 
 

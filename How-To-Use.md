@@ -428,8 +428,6 @@ _Depending on what tuning program you use have a look at "Engine Load Compensati
    _Eg people with OP2 and using RomRaider would have to log MRP (psi relative sea level):_
  
           `scalingrpn = x,760,-,0.01933677,*`
-_If you are using Manifold Relative Pressure and you are above sea level - you will need to make correction to the values in the log file as program currently doesn't encounter for that: mrp = mrp + YourAtmPressure - 14.7_
-
 
 
 

@@ -1,4 +1,4 @@
-#### General:
+## General:
 
 Once you have downloaded the zip or tar.gz file you can unzip it to any folder you would like the program to reside in.
 
@@ -11,7 +11,13 @@ If the program doesn't startup please make sure that:
 1. you use look-and-feel that is available (WindowsLookAndFeel under Windows and MotifLookAndFeel under linux are always safe bet). 
 2. java is in your PATH. You can also specify java bin folder in the run script. 
 
-#### Open Loop
+
+
+
+
+
+
+## Open Loop
 
 **Credits:**
 
@@ -183,7 +189,9 @@ More info can be found **[here](http://forums.nasioc.com/forums/showthread.php?t
 
 
 
-#### Closed Loop
+
+
+## Closed Loop
 
 **Credits:**
 
@@ -335,7 +343,12 @@ _use left mouse button click-and-drag a curve point to move that point up/down (
 More info can be found **[here](http://forums.nasioc.com/forums/showthread.php?t=1427448&highlight=maf+scaling)**
 
 
-#### Rescale
+
+
+
+
+
+## Rescale
 
 **Credits:**
 
@@ -373,13 +386,19 @@ After the new MAF Voltage values are calculated, for each MAF Voltage cell a new
 
 7. Flash the modified ROM to your ECU.
 
-#### Load Comp
+
+
+
+
+## Load Comp / Injector PW Comp
 
 **Credits:**
 
 This tool addition was requested by Kodename47 and is based on his tweaks to Airboy's Load Comp spreadsheet.
 
-The tool should work for Load Comp table tuning based on Manifold Pressure as well as Per-Cylinder Compensation based on Injector Pulse Width as long as proper params are logged in proper units (see the note in Usage section).
+The tool will work for Load Comp table tuning based on Manifold Pressure as well as Per-Cylinder Compensation based on Injector Pulse Width as long as proper params are logged in proper units (see the note in Usage section).
+
+The information below will cover Load Compensation but for Injector Pulse Width Compensation everything is the same except that instead of "Manifold Pressure" you will need to select "Injector Pulse Width" into that column.
 
 **Logic:**
 
@@ -460,7 +479,10 @@ You can also look at suggested corrections in 3D Chart
 More info can be found **[here](http://forums.nasioc.com/forums/showthread.php?t=2228118)**
 
 
-#### MAF IAT Comp
+
+
+
+## MAF IAT Comp
 
 **Credits:**
 
@@ -544,7 +566,12 @@ You can also look at suggested corrections in 3D Chart
 
 More info can be found **[here](http://www.ft86club.com/forums/showpost.php?p=1790290&postcount=149)**
 
-#### MAF VE Calc
+
+
+
+
+
+## MAF VE Calc
 
 **Credits:**
 
@@ -624,7 +651,8 @@ More info can be found **[here](http://www.romraider.com/forum/viewtopic.php?f=3
 
 
 
-#### WOT Best VVT
+
+## WOT Best VVT
 
 **Credits:**
 
@@ -722,7 +750,10 @@ Select individual pull from the drop down menu Click on 'View' button to plot da
 
 
 
-#### Log Stats
+
+
+
+## Log Stats
 
 **Credits:**
 
@@ -761,7 +792,13 @@ You can also look at the stats in 3D Chart (not always applicable)
 ![](http://i846.photobucket.com/albums/ab23/vladimsh/mafscaling_howto/ls_chart.png)
 
 
-#### Log View
+
+
+
+
+
+
+## Log View
 
 **Credits:**
 

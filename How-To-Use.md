@@ -400,7 +400,7 @@ The tool will work for Load Comp table tuning based on Manifold Pressure as well
 
 _Note:_
 
-_The information below will cover Load Compensation but for Injector Pulse Width Compensation everything is the same except that instead of **"Manifold Pressure"** you will need to select **"Injector Pulse Width"** into that column._
+_The information below will cover Load Compensation but for Injector Pulse Width Compensation everything is the same except that instead of "Manifold Pressure" you will need to select "Injector Pulse Width" into that column._
 
 **Logic:**
 

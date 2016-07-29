@@ -7,7 +7,7 @@
 
 3. **[Rescale](How-To-Use#rescale)** - used for custom MAF reallocation of existing curve points. Sometimes after adding modifications and rescaling (Open/Closed loop) the MAF table you may find out that some of the points at low MAF voltage scale are never hit (at idle your log shows MAFv values which are closer to 3rd or 4th point of MAF scaling), and some other times you may find that the points at high MAF voltage scale are never hit (at WOT redline cutoff you log shows MAFv values closer to some point which has 3-4 more points after it). Those "unused" points could be reallocated to the mid-upper effective range to improving the accuracy of Air/Fuel calculation of closed/open loop transitional and open loop area of MAF curve.
 
-4. **[Load Comp](How-To-Use#load-comp)** - used to adust Load Compensation table to improve fueling calculation based on engine RPM and Manifold Pressure
+4. **[Load Comp / Injector Pulse Width Compensation](How-To-Use#load-comp)** - used to adjust Load Compensation or Injector Pulse Width Compensation tables to improve fueling calculation based on engine RPM and Manifold Pressure for Load or Injector Pulse Width for PW
 
 5. **[MAF IAT Comp](How-To-Use#maf-iat-comp)** - used to adust Intake Air Temperature Compensation table to improve fueling calculation based on IAT temperature and Mass Air Flow
 

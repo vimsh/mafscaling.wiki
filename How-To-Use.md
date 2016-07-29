@@ -398,7 +398,9 @@ This tool addition was requested by Kodename47 and is based on his tweaks to Air
 
 The tool will work for Load Comp table tuning based on Manifold Pressure as well as Per-Cylinder Compensation based on Injector Pulse Width as long as proper params are logged in proper units (see the note in Usage section).
 
-The information below will cover Load Compensation but for Injector Pulse Width Compensation everything is the same except that instead of "Manifold Pressure" you will need to select "Injector Pulse Width" into that column.
+_Note:_
+
+_The information below will cover Load Compensation but for Injector Pulse Width Compensation everything is the same except that instead of **"Manifold Pressure"** you will need to select **"Injector Pulse Width"** into that column._
 
 **Logic:**
 

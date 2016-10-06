@@ -1,6 +1,10 @@
 #### http://vimsh.github.io/mafscaling/
 ### Mafscaling 
-#### is a program which helps to tune Subaru cars by processing and analyzing ECU logs. It was initially written for MAF scaling (thus the name) and then it was extended to provide more tools. At the moment the following tabs are available:
+#### is a program which helps to tune Subaru cars by processing and analyzing ECU logs. It was initially written for MAF scaling (thus the name) and then it was extended to provide more tools.
+
+#### _Note:&nbsp;&nbsp;&nbsp;&nbsp;In order to load the log file please make sure that file doesn't have any extra information at the top and actually starts with column headers_
+
+#### At the moment the following tabs are available:
 
 1. **[Open Loop](How-To-Use#open-loop)** - used for open loop MAF (Mass Air Flow) scaling based on WOT (Wide Open Throttle) pulls. You would use it whenever you install upgrades that change Air/Fuel ratio, eg CAI (Cold Air Intake), larger injectors.
 

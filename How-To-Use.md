@@ -1,5 +1,7 @@
 ## General:
 
+#### _Note:&nbsp;&nbsp;&nbsp;&nbsp;In order to load the log file please make sure that file doesn't have any extra information at the top and actually starts with column headers_
+
 Once you have downloaded the zip or tar.gz file you can unzip it to any folder you would like the program to reside in.
 
 There are 2 "run" scripts (run.bat is for Windows and run.sh is for Linux) in the folder which will start the program.

@@ -771,7 +771,7 @@ The tool is to help in analyzing the log data and visualizing data distribution 
 
 ![](http://i846.photobucket.com/albums/ab23/vladimsh/mafscaling_howto/ls_main.png)
 
-1. Select log file to be analyzed.
+1. Select log file(s) to be analyzed. Please note that if more than one files are being opened the Time column would not be added to the drop downs. In addition, all files must have the same columns.
 
 2. Select X-Axis column from available columns in log file (eg Engine Load).
 

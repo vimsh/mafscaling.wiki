@@ -769,7 +769,7 @@ The tool is to help in analyzing the log data and visualizing data distribution 
 
 **Usage:**
 
-![](http://i846.photobucket.com/albums/ab23/vladimsh/mafscaling_howto/ls_main_1.png)
+![](http://i846.photobucket.com/albums/ab23/vladimsh/mafscaling_howto/ls_main.png)
 
 1. Select log file(s) to be analyzed. Please note that if more than one files are being opened the Time column would not be added to the drop downs. In addition, all files must have the same columns.
 
@@ -781,7 +781,7 @@ The tool is to help in analyzing the log data and visualizing data distribution 
 
 5. Set X-Axis rounding - 'step' (eg 0.1 for Engine Load) or set the fixed scaling values for X-Axis column (please note that setting step takes priority over fixed scale values).
 
-![](http://i846.photobucket.com/albums/ab23/vladimsh/mafscaling_howto/ls_axes_1.png)
+![](http://i846.photobucket.com/albums/ab23/vladimsh/mafscaling_howto/ls_axes.png)
 
 6. Set Y-Axis rounding - 'step' (eg 200 for Engine Speed) or set the fixed scaling values for Y-Axis column (please note that setting step takes priority over fixed scale values).
 

@@ -789,6 +789,8 @@ The tool is to help in analyzing the log data and visualizing data distribution 
 
 8. Optionally set the filter(s) columns, comparison method, and value to be compared against. Please note that the row log data value for Data column will be compared against the filter. Also note that for equality the Data column values are rounded to the same number of decimal points as the filter input value.
 
+![](http://i846.photobucket.com/albums/ab23/vladimsh/mafscaling_howto/ls_filters.png)
+
 9. Click on 'GO' button.
 
 You can also look at the stats in 3D Chart (not always applicable)

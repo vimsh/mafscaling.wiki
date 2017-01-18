@@ -831,7 +831,7 @@ The tool displays data in a table format, allows single column filtering, and di
 
 4. Click on desired column header to display data curves or you can switch to column headers view and select columns from a list. Please note that curves are displayed based on filtered data set but disregards applied sorting.
    ![](http://i846.photobucket.com/albums/ab23/vladimsh/mafscaling_howto/lv_plot.png)
-   ![](http://i846.photobucket.com/albums/ab23/vladimsh/mafscaling_howto/lv_hdr.png)
+   ![](http://i846.photobucket.com/albums/ab23/vladimsh/mafscaling_howto/lv_header.png)
 
 5. Multiple column can be selected to display multiple curves.
 

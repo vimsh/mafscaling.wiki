@@ -902,8 +902,10 @@ The tool displays data in a table format, allows single column filtering, and di
 
       * Time (RPM aligned) - all data points are plotted in ascending order of corresponding Time value for the same row, however the start of each curve is aligned by RPM - another words it starts at a time other curve(s) has(ve) reached RPM this curve starts at.
 
- * click on 'View' button.
+ * Click on 'View' button.
 
-   ![](http://i846.photobucket.com/albums/ab23/vladimsh/mafscaling_howto/lv_w.png)
+ * You can export selected WOT Pulls into separate CSV files (eg to use for Virtual Dyno) - click on 'Export Selected Pulls' button and pick a directory to save files into.
+
+   ![](http://i846.photobucket.com/albums/ab23/vladimsh/mafscaling_howto/lv_wot.png)
 
 

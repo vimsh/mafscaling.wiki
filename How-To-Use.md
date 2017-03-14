@@ -350,7 +350,7 @@ More info can be found **[here](http://forums.nasioc.com/forums/showthread.php?t
 
 
 
-## Rescale
+## MAF Rescale
 
 **Credits:**
 

@@ -392,6 +392,54 @@ After the new MAF Voltage values are calculated, for each MAF Voltage cell a new
 
 
 
+
+
+## Table Rescale
+
+**Logic:**
+
+The tool rescales existing 2D/3D tables.
+
+All the calculation are done as real numbers and no rounding is done at any step. The screen though does allow the user to display X/Y-Axis (headers) and data values as integers as well as specify desired decimal precision number.
+
+There are two interpolation methods provided by the program: linear and cubic spline for 2D tables; bi-linear and bi-cubic spline for 3D tables.
+
+_**The logic is as follow:**_
+
+If new value for X/Y header cell falls in the range of the current table then new value(s) are interpolated using user selected interpolation method.
+
+If new value for X/Y header cell falls outside of the range of the current table then:
+
+ * the new value for 2D table is extrapolated based on values in the two nearest columns for horizontal table or rows for vertical table.
+ 
+ * the new values for 3D table are calculated as 2D extrapolation for each row if column header value was modified or 2D extrapolation for each column if row header value was modified.
+
+**_Note:_**
+
+Even 2D tables extrapolation is prone to error and it has a higher risk of producing meaningless data. For 3D tables extrapolation will be erroneous and provided just as a convenience to get a starting point.
+
+**Usage:**
+
+![](http://i846.photobucket.com/albums/ab23/vladimsh/mafscaling_howto/tablerescale.png)
+
+1. Paste your table into the first cell of the "Original Table".
+
+2. Select interpolation method (default is linear).
+
+3. Start modifying header values.
+
+4. Once you start making your changes the 3D Chart panel will display the new surface for 3D table or new curve for 2D table.
+
+5. You can reset your changes by clicking "Reset Rescaled" button.
+
+6. You can change numeric precision and/or chose to display header values and/or data values as integers at any time.
+
+![](http://i846.photobucket.com/albums/ab23/vladimsh/mafscaling_howto/tablerescaleplot.png)
+
+
+
+
+
 ## Load Comp / Injector PW Comp
 
 **Credits:**

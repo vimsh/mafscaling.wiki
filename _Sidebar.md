@@ -4,6 +4,7 @@
  * [[Open Loop|How-To-Use#open-loop]]
  * [[Closed Loop|How-To-Use#closed-loop]]
  * [[MAF Rescale|How-To-Use#rescale]]
+ * [[Table Rescale|How-To-Use#table-rescale]]
  * [[Load Comp / Inj PW Comp|How-To-Use#load-comp--injector-pw-comp]]
  * [[MAF IAT Comp|How-To-Use#maf-iat-comp]]
  * [[MAF VE Calc|How-To-Use#maf-ve-calc]]

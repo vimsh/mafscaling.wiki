@@ -32,7 +32,7 @@ A special 'thank you' to Td-d and Kodename47 for providing feedback.
 
 Logged MAF voltage and AFR % error are fitted to your current MAF scaling and new scaling is suggested. 
 
-The raw AFR is calculated as wideband `AFR / ((100 - (LTFT + STFT)) / 100)`. The AFR % error is calculated as `(raw AFR - interpolated AFR) / interpolated AFR * 100)`, where interpolated AFR is interpolated from "Primary Open Loop Fueling" table or `(raw AFR - commanded AFR) / commanded AFR * 100)` if you log "Commanded Afr" and set the column in settings. 
+The raw AFR is calculated as wideband `AFR / ((100 - (LTFT + STFT)) / 100)`. The AFR % error is calculated as `(raw AFR - interpolated AFR) / interpolated AFR * 100)`, where interpolated AFR is interpolated from "Primary Open Loop Fueling" table or `(raw AFR - ECU Target AFR) / ECU Target AFR * 100)` if you log "Commanded AFR" / "Fueling Final Base" and set the "ECU Target AFR" column in settings.
 
 The 'advantage' is that since a lot of the data points are between cells, it distributes the % error between cells based on how far your data point is from the cell value. 
 
@@ -79,15 +79,15 @@ _for quick selection of cells in a table click on the first cell, hold shift key
 ![](http://i846.photobucket.com/albums/ab23/vladimsh/mafscaling_howto/ol.png)
 
 
-1. Do several 3rd or 4th gear WOT logs from 2000 rpm to redline, log "Throttle Angle %", "AFR Learning (LTFT)", "AFR Correction (STFT)", "MAF Voltage", "AFR" from Wideband O2 (unless your car O2 is WB), "Engine Speed", and "Engine Load (g/rev)". If your logging tool allows it, also log "Commanded Afr".
+1. Do several 3rd or 4th gear WOT logs from 2000 rpm to redline, log "Throttle Angle %", "AFR Learning (LTFT)", "AFR Correction (STFT)", "MAF Voltage", "AFR" from Wideband O2 (unless your car O2 is WB), and "Engine Speed". If your logging tool allows it, also log "Commanded Afr" or "Fueling Final Base" to use as "ECU Target AFR". Additionally if you intend to use "Primary Open Loop Fueling" table (i.e. you do not have "Commanded Afr" or "FFB" available) you must log "Engine Load (g/rev)" if table has load-based Y-Axis or "Manifold Absolute Pressure (psi absolute)" if table's Y-Axis is MAP-based.
 
-2. If you have map switching option and log a single file with multiple maps then you must log "Commanded Afr" as there is no on-the-fly switching of "Primary Open Loop Fueling" table.
+2. If you have map switching option and log a single file with multiple maps then you must log "Commanded Afr" / "Fueling Final Base" as there is no on-the-fly switching of "Primary Open Loop Fueling" table.
 
 3. Open your tune in RomRaider.
 
 4. Expand "Mass Airflow /Engine Load" tables group and copy "MAF Sensor Scaling" table by clicking "Edit"->"Copy Table" into the first cell of "Current MAF Scaling" table on the tool. If you copy MAF scaling from a vertically laid out table then use "Paste Vertical" right click menu option.
 
-5. If you did not log "Commanded Afr", click "POL Fueling" button to set open loop fueling data. 
+5. If you did not log "Commanded Afr" / "Fueling Final Base", click "POL Fueling" button to set open loop fueling data. 
 
  * Open your tune in RomRaider.
 
@@ -98,7 +98,7 @@ _for quick selection of cells in a table click on the first cell, hold shift key
  * Most likely the "Primary Open Loop Fueling" table will stay the same, so for auto-loading next time you can click on "Set Default" and save this table in a new file. If you do have another tune with a different "Primary Open Loop Fueling" table, you can click on "Clear" to clear out table, then paste data from second "Primary Open Loop Fueling" table, click on "Set Default" and save this table in a new file. To switch between different Primary Open Loop Fueling tables saved in files click on "Clear" to clear table, then click on "Load" to load data from file, then click on "Set Default" so that next time it will be loaded automatically.
 
 
-6. If you did log "Commanded Afr" then you must set the column name in settings screen while loading log file. If that column is empty then "Primary Open Loop Fueling" table is used and values are interpolated from table (much slower).
+6. If you did log "Commanded Afr" / "Fueling Final Base" then you should set the "ECU Target AFR" column name in settings screen while loading log file. If that column is empty then "Primary Open Loop Fueling" table is used and values are interpolated from table (much slower).
 
 7. Now you have two ways to proceed: 
 
@@ -504,7 +504,7 @@ Caclulate AFR error correction ratio for each row in a log as:
 
       `CL corr = (100 + LTFT + STFT) / 100`
 
-      `OL corr = (AFR / ((100 - (LTFT + STFT)) / 100)) / Commanded AFR`
+      `OL corr = (AFR / ((100 - (LTFT + STFT)) / 100)) / ECU Target AFR`
 
 Get per cell log data samples by finding nearest cell based on IAT and MAF. If sample set is less than the cell hit count - discard it.
 
@@ -534,13 +534,13 @@ _Depending on what tuning program you use have a look at "MAF (IAT) Compensation
 ![](http://i846.photobucket.com/albums/ab23/vladimsh/mafscaling_howto/ic_main.png)
 
 
-1. Log "Time%", "Engine Speed", "Engine Load", "Throttle Angle %", "IAT" (see the note above), "AFR Learning (LTFT)", "AFR Correction (STFT)", "MAF Voltage", "Wideband AFR", "Mass Airflow", "CL/OL Status", and "Commanded AFR" if your logging tool has it.
+1. Log "Time", "Engine Speed", "Throttle Angle %", "IAT" (see the note above), "AFR Learning (LTFT)", "AFR Correction (STFT)", "MAF Voltage", "Wideband AFR", "Mass Airflow", "CL/OL Status", and if your logging tool has it - "Commanded AFR" / "Fueling Final Base" to use as "ECU Target AFR". Additionally if you intend to use "Primary Open Loop Fueling" table (i.e. you do not have "Commanded Afr" or "FFB" available) you must log "Engine Load (g/rev)" if table has load-based Y-Axis or "Manifold Absolute Pressure (psi absolute)" if table's Y-Axis is MAP-based.
 
 2. Open your tune in RomRaider.
 
 3. Expand "Mass Airflow /Engine Load" tables group and copy "MAF Compensation (IAT)" table by clicking "Edit"->"Copy Table" into the first cell of "Current MAF IAT compensation table" table on the tool.
 
-4. If you did not log "Commanded Afr", click "POL Fueling" button to set open loop fueling data. 
+4. If you did not log "Commanded Afr" / "Fueling Final Base", click "POL Fueling" button to set open loop fueling data. 
 
  * Open your tune in RomRaider.
 

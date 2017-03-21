@@ -402,7 +402,11 @@ The tool rescales existing 2D/3D tables.
 
 All the calculation are done as real numbers and no rounding is done at any step. The screen though does allow the user to display X/Y-Axis (headers) and data values as integers as well as specify desired decimal precision number.
 
-There are two interpolation methods provided by the program: linear and cubic spline for 2D tables; bi-linear and bi-cubic spline for 3D tables.
+There are two interpolation methods provided by the program: linear and cubic spline for 2D tables; bi-linear and bi-cubic spline for 3D tables. ECU uses linear/bilinear interpolation, however when rescaling it may make sense to use cubic spline/bicubic spline to smooth the surface as cubic spline interpolation may better match slopes and the concavities of each individual interpolating segment.
+
+If you're not sure which interpolation method to use it is always safe to use linear interpolation. If you're willing to play with the surface and values you can open another instance of the program and try out cubic spline interpolation and then compare values and/or surfaces side by side.
+
+In any case, the rescaled table should be retuned based on new logs collected after rescaling.
 
 _**The logic is as follow:**_
 
@@ -420,7 +424,11 @@ Even 2D tables extrapolation is prone to error and it has a higher risk of produ
 
 **Usage:**
 
+3D table
 ![](http://i846.photobucket.com/albums/ab23/vladimsh/mafscaling_howto/tablerescale.png)
+
+2D horizontal (vertical layout is supported as well)
+![](http://i846.photobucket.com/albums/ab23/vladimsh/mafscaling_howto/tablerescale2.png)
 
 1. Paste your table into the first cell of the "Original Table".
 
@@ -434,7 +442,11 @@ Even 2D tables extrapolation is prone to error and it has a higher risk of produ
 
 6. You can change numeric precision and/or chose to display header values and/or data values as integers at any time.
 
+3D surface
 ![](http://i846.photobucket.com/albums/ab23/vladimsh/mafscaling_howto/tablerescaleplot.png)
+
+2D Curve
+![](http://i846.photobucket.com/albums/ab23/vladimsh/mafscaling_howto/tablerescaleplot2.png)
 
 
 

@@ -119,7 +119,7 @@ _for quick selection of cells in a table click on the first cell, hold shift key
 
     * OL/CL Transition - Number of Rows to Skip - this option may be used because some rows at the start and end of WOT may be incorrect due to variable WB delay.
 
-![](http://i846.photobucket.com/albums/ab23/vladimsh/mafscaling_howto/ol.png)
+![](http://i846.photobucket.com/albums/ab23/vladimsh/mafscaling_howto/ol1.png)
 
 8. At this point you can save all the input data for future reference or re-scaling by clicking on "Save" button at the top bar.
 
@@ -278,7 +278,7 @@ _for quick selection of cells in a table click on the first cell, hold shift key
 
 9. Click on the "Chart" tab to see MAF corrected curve.
 
-![](http://i846.photobucket.com/albums/ab23/vladimsh/mafscaling_howto/cl.png)
+![](http://i846.photobucket.com/albums/ab23/vladimsh/mafscaling_howto/cl1.png)
 
 
 _**Chart Tab**_
@@ -440,10 +440,10 @@ Even 2D tables extrapolation is prone to error and it has a higher risk of produ
 **Usage:**
 
 3D table
-![](http://i846.photobucket.com/albums/ab23/vladimsh/mafscaling_howto/tablerescale.png)
+![](http://i846.photobucket.com/albums/ab23/vladimsh/mafscaling_howto/tabrescale.png)
 
 2D horizontal (vertical layout is supported as well)
-![](http://i846.photobucket.com/albums/ab23/vladimsh/mafscaling_howto/tablerescale2.png)
+![](http://i846.photobucket.com/albums/ab23/vladimsh/mafscaling_howto/tabrescale2.png)
 
 1. Paste your table into the first cell of the "Original Table".
 
@@ -458,10 +458,10 @@ Even 2D tables extrapolation is prone to error and it has a higher risk of produ
 6. You can change numeric precision and/or chose to display header values and/or data values as integers at any time.
 
 3D surface
-![](http://i846.photobucket.com/albums/ab23/vladimsh/mafscaling_howto/tablerescaleplot.png)
+![](http://i846.photobucket.com/albums/ab23/vladimsh/mafscaling_howto/tabrescaleplot.png)
 
 2D Curve
-![](http://i846.photobucket.com/albums/ab23/vladimsh/mafscaling_howto/tablerescaleplot2.png)
+![](http://i846.photobucket.com/albums/ab23/vladimsh/mafscaling_howto/tabrescaleplot2.png)
 
 
 

@@ -76,8 +76,6 @@ _for quick selection of cells in a table click on the first cell, hold shift key
 
 
 
-![](http://i846.photobucket.com/albums/ab23/vladimsh/mafscaling_howto/ol.png)
-
 
 1. Do several 3rd or 4th gear WOT logs from 2000 rpm to redline, log "Throttle Angle %", "AFR Learning (LTFT)", "AFR Correction (STFT)", "MAF Voltage", "AFR" from Wideband O2 (unless your car O2 is WB), and "Engine Speed". If your logging tool allows it, also log "Commanded Afr" or "Fueling Final Base" to use as "ECU Target AFR". Additionally if you intend to use "Primary Open Loop Fueling" table (i.e. you do not have "Commanded Afr" or "FFB" available) you must log "Engine Load (g/rev)" if table has load-based Y-Axis or "Manifold Absolute Pressure (psi absolute)" if table's Y-Axis is MAP-based.
 
@@ -98,7 +96,12 @@ _for quick selection of cells in a table click on the first cell, hold shift key
  * Most likely the "Primary Open Loop Fueling" table will stay the same, so for auto-loading next time you can click on "Set Default" and save this table in a new file. If you do have another tune with a different "Primary Open Loop Fueling" table, you can click on "Clear" to clear out table, then paste data from second "Primary Open Loop Fueling" table, click on "Set Default" and save this table in a new file. To switch between different Primary Open Loop Fueling tables saved in files click on "Clear" to clear table, then click on "Load" to load data from file, then click on "Set Default" so that next time it will be loaded automatically.
 
 
+![](http://i846.photobucket.com/albums/ab23/vladimsh/mafscaling_howto/polf.png)
+
+
 6. If you did log "Commanded Afr" / "Fueling Final Base" then you should set the "ECU Target AFR" column name in settings screen while loading log file. If that column is empty then "Primary Open Loop Fueling" table is used and values are interpolated from table (much slower).
+
+![](http://i846.photobucket.com/albums/ab23/vladimsh/mafscaling_howto/ol2.png)
 
 7. Now you have two ways to proceed: 
 
@@ -116,6 +119,7 @@ _for quick selection of cells in a table click on the first cell, hold shift key
 
     * OL/CL Transition - Number of Rows to Skip - this option may be used because some rows at the start and end of WOT may be incorrect due to variable WB delay.
 
+![](http://i846.photobucket.com/albums/ab23/vladimsh/mafscaling_howto/ol.png)
 
 8. At this point you can save all the input data for future reference or re-scaling by clicking on "Save" button at the top bar.
 
@@ -231,8 +235,6 @@ _use right mouse button click to see the menu of available actions on tables._
 
 _for quick selection of cells in a table click on the first cell, hold shift key and click on the last cell; all the cells in between will be highlighted._
 
-![](http://i846.photobucket.com/albums/ab23/vladimsh/mafscaling_howto/cl.png)
-
 
 1. Go for a drive to ensure car as it normal operating temp (5 minute drive should be fine in warm areas, longer for colder areas).
 
@@ -260,17 +262,23 @@ _for quick selection of cells in a table click on the first cell, hold shift key
 
  * Most likely the "Primary Open Loop Fueling" table will stay the same, so for auto-loading next time you can click on "Set Default" and save this table in a new file. If you do have another tune with a different "Primary Open Loop Fueling" table, you can click on "Clear" to clear out table, then paste data from second "Primary Open Loop Fueling" table, click on "Set Default" and save this table in a new file. To switch between different Primary Open Loop Fueling tables saved in files click on "Clear" to clear table, then click on "Load" to load data from file, then click on "Set Default" so that next time it will be loaded automatically.
 
+![](http://i846.photobucket.com/albums/ab23/vladimsh/mafscaling_howto/polf.png)
+
 6. Now you have two ways to proceed: 
 
  * If you have saved data from previous run and would like to see the graphs or modify some data manually you can load that run using "Load" button.
 
  * If you just log file(s) (make sure that log starts with column headers) then click on "Load Log" button, select your log file, select asked columns from log file AND set desired filters values. Please pay attention to filters on some columns to filter out noisy data. Once the log file is processed you should see closed loop data populated in the table. Repeat this procedure to load more log files - the data will be appended to the table.
 
+![](http://i846.photobucket.com/albums/ab23/vladimsh/mafscaling_howto/cl2.png)
+
 7. At this point you can save all the input data for future reference or re-scaling by clicking on "Save" button at the top bar.
 
 8. Click on "GO" button at the top bar right corner to generate AFR data table and corrected MAF curve.
 
 9. Click on the "Chart" tab to see MAF corrected curve.
+
+![](http://i846.photobucket.com/albums/ab23/vladimsh/mafscaling_howto/cl.png)
 
 
 _**Chart Tab**_
@@ -396,6 +404,10 @@ After the new MAF Voltage values are calculated, for each MAF Voltage cell a new
 
 ## Table Rescale
 
+**Credits:**
+
+This tool was requested by MFB.
+
 **Logic:**
 
 The tool rescales existing 2D/3D tables.
@@ -412,11 +424,14 @@ _**The logic is as follow:**_
 
 If new value for X/Y header cell falls in the range of the current table then new value(s) are interpolated using user selected interpolation method.
 
-If new value for X/Y header cell falls outside of the range of the current table then:
+If new value for X/Y header cell falls outside of the range of the current table and "extrapolate" checkbox is selected then:
 
  * the new value for 2D table is extrapolated based on values in the two nearest columns for horizontal table or rows for vertical table.
  
  * the new values for 3D table are calculated as 2D extrapolation for each row if column header value was modified or 2D extrapolation for each column if row header value was modified.
+ 
+Otherwise, if "extrapolate" checkbox is not selected, values from last/first column/row are used.
+
 
 **_Note:_**
 
@@ -434,7 +449,7 @@ Even 2D tables extrapolation is prone to error and it has a higher risk of produ
 
 2. Select interpolation method (default is linear).
 
-3. Start modifying header values.
+3. Start modifying header values. You can use undo/redo buttons in case you make a mistake or would like to re-adjust the value.
 
 4. Once you start making your changes the 3D Chart panel will display the new surface for 3D table or new curve for 2D table.
 

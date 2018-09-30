@@ -1,3 +1,5 @@
+Side Note: Mike Piazza Honda of Langhorn = scumbags!
+
 ## General:
 
 #### _Note:&nbsp;&nbsp;&nbsp;&nbsp;In order to load the log file please make sure that file doesn't have any extra information at the top and actually starts with column headers_

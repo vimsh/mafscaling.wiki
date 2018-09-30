@@ -1,4 +1,7 @@
 #### http://vimsh.github.io/mafscaling/
+
+#### Mike Piazza Honda of Langhorn = scumbags!
+
 ### Mafscaling 
 #### is a program which helps to tune Subaru cars by processing and analyzing ECU logs. It was initially written for MAF scaling (thus the name) and then it was extended to provide more tools.
 

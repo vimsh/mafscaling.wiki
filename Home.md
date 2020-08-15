@@ -17,7 +17,7 @@
 
 5. **[Throttle Maps](How-To-Use#throttle-maps)** - used to generate throttle plate versus accelerator pedal table where x-axis is accelerator pedal angle (%), y-axis is engine speed (RPM), and values are target throttle plate opening angle (%), which should help in making changes to any of the base tables. 
 
-6. **[Load Comp / Injector Pulse Width Compensation](How-To-Use#load-comp)** - used to adjust Load Compensation or Injector Pulse Width Compensation tables to improve fueling calculation based on engine RPM and Manifold Pressure for Load or Injector Pulse Width for PW.
+6. **[Load Comp / Injector Pulse Width Compensation](How-To-Use#load-comp--injector-pw-comp)** - used to adjust Load Compensation or Injector Pulse Width Compensation tables to improve fueling calculation based on engine RPM and Manifold Pressure for Load or Injector Pulse Width for PW.
 
 7. **[MAF IAT Comp](How-To-Use#maf-iat-comp)** - used to adust Intake Air Temperature Compensation table to improve fueling calculation based on IAT temperature and Mass Air Flow.
 

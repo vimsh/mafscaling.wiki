@@ -467,6 +467,59 @@ Even 2D tables extrapolation is prone to error and it has a higher risk of produ
 
 
 
+
+
+## Throttle Maps
+
+**Credits:**
+
+This tool addition was requested and driven by Welaish.
+
+**Logic:**
+
+The tool rescales existing 2D/3D tables.
+
+The tool is to generate throttle plate versus accelerator pedal table where x-axis is accelerator pedal angle (%), y-axis is engine speed (RPM), and values are target throttle plate opening angle (%), which should help in making changes to any of the base tables. 
+
+_**The logic is as follow:**_
+
+Requested Torque (Accelerator Pedal) table is taken as a base and the resulting table will have the same X and Y Axis.
+
+For every value in Requested Torque (Accelerator Pedal) table a new value is being calculated for resulting table.
+
+The calculated value is 2D bilinear interpolation for RPM from Requested Torque (Accelerator Pedal) and calculated ratio of Requested Torque (Accelerator Pedal) to Requested Torque Base (RPM).
+ 
+The latter ratio is calculated as:
+
+`value = RequestedTorque (Accel Pedal) \ RequestedTorque (RPM)`
+
+Where RequestedTorque (RPM) is interpolated from Requested Torque Base (RPM) table based on RPM from Requested Torque (Accelerator Pedal) table.
+
+**Usage:**
+
+1. Open your tune in RomRaider.
+
+2. Expand "Drive-By-Wire Throttle" tables group.
+
+3. Copy "Requested Torque Base (RPM)" table by clicking "Edit"->"Copy Table" into the first cell of "Requested Torque - RPM" table on the tool (first table on top panel).
+
+4. Copy "Requested Torque (Accelerator Pedal)" table by clicking "Edit"->"Copy Table" into the first cell of "Requested Torque - Accelerator Pedal" table on the tool (second table on top panel).
+
+5. Copy "Target Throttle Plate Position (Requested Torque)" table by clicking "Edit"->"Copy Table" into the first cell of "Target Throttle Plate Position" table on the tool (third table on top panel).
+
+6. Click on "GO" button at the top bar right corner to generate Throttle Plate vs Accelerator Pedal table.
+
+![](https://www.imshnet.com/mafscaling/trtlmaps1.png)
+
+3D surface
+![](https://www.imshnet.com/mafscaling/trtlmaps2.png)
+
+
+
+
+
+
+
 ## Load Comp / Injector PW Comp
 
 **Credits:**

@@ -509,6 +509,10 @@ Where RequestedTorque (RPM) is interpolated from Requested Torque Base (RPM) tab
 
 6. Click on "GO" button at the top bar right corner to generate Throttle Plate vs Accelerator Pedal table.
 
+**Note:**
+Selecting cell in the "Requested Torque (Accelerator Pedal)" table will highlight all cells used for calculation in "Requested Torque Base (RPM)" and "Target Throttle Plate Position (Requested Torque)" tables as well as result cell in "Throttle Plate vs Accelerator Pedal" table.
+
+
 ![](https://www.imshnet.com/mafscaling/trtlmaps1.png)
 
 3D surface

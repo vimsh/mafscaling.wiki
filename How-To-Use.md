@@ -440,7 +440,7 @@ Even 2D tables extrapolation is prone to error and it has a higher risk of produ
 **Usage:**
 
 3D table
-![](https://www.imshnet.com/mafscaling/tabrescale.png)
+![](https://www.imshnet.com/mafscaling/tab_rescale.png)
 
 2D horizontal (vertical layout is supported as well)
 ![](https://www.imshnet.com/mafscaling/tabrescale2.png)

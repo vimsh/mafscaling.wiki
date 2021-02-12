@@ -278,7 +278,7 @@ _for quick selection of cells in a table click on the first cell, hold shift key
 
 9. Click on the "Chart" tab to see MAF corrected curve.
 
-![](https://www.imshnet.com/mafscaling/cl1.png)
+![](https://www.imshnet.com/mafscaling/cl_1.png)
 
 
 _**Chart Tab**_

@@ -119,7 +119,7 @@ _for quick selection of cells in a table click on the first cell, hold shift key
 
     * OL/CL Transition - Number of Rows to Skip - this option may be used because some rows at the start and end of WOT may be incorrect due to variable WB delay.
 
-![](https://www.imshnet.com/mafscaling/ol1.png)
+![](https://www.imshnet.com/mafscaling/ol_1.png)
 
 8. At this point you can save all the input data for future reference or re-scaling by clicking on "Save" button at the top bar.
 

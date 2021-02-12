@@ -515,10 +515,10 @@ Selecting cell in the "Requested Torque (Accelerator Pedal)" table will highligh
 
 
 
-![](https://www.imshnet.com/mafscaling/trtlmaps1.png)
+![](https://www.imshnet.com/mafscaling/trtlmaps_1.png)
 
 3D surface
-![](https://www.imshnet.com/mafscaling/trtlmaps2.png)
+![](https://www.imshnet.com/mafscaling/trtlmaps_2.png)
 
 
 

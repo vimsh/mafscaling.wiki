@@ -458,10 +458,10 @@ Even 2D tables extrapolation is prone to error and it has a higher risk of produ
 6. You can change numeric precision and/or chose to display header values and/or data values as integers at any time.
 
 3D surface
-![](https://www.imshnet.com/mafscaling/tabrescaleplot.png)
+![](https://www.imshnet.com/mafscaling/tab_rescaleplot.png)
 
 2D Curve
-![](https://www.imshnet.com/mafscaling/tabrescaleplot2.png)
+![](https://www.imshnet.com/mafscaling/tab_rescaleplot2.png)
 
 
 

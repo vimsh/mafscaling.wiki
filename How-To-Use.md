@@ -903,7 +903,7 @@ The tool is to help in analyzing the log data and visualizing data distribution 
 
 **Usage:**
 
-![](https://www.imshnet.com/mafscaling/ls_main_screen.png)
+![](https://www.imshnet.com/mafscaling/ls_mainscreen.png)
 
 1. Select log file(s) to be analyzed. Please note that if more than one files are being opened the Time column would not be added to the drop downs. In addition, all files must have the same columns.
 

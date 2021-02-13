@@ -862,7 +862,7 @@ You can load multiple logs into one comparison, so click Load Log button again a
 
 3. Click GO button. The best VE at the RPM axis points are calculated and the corresponding VVT values from the logs are shown in the VVT1 and VVT2 columns.
 
-![](https://www.imshnet.com/mafscaling/wot_best_vvt3.png)
+![](https://www.imshnet.com/mafscaling/wot_bestvvt3.png)
 
 
 _Chart Tab_

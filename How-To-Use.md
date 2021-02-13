@@ -964,8 +964,8 @@ The tool displays data in a table format, allows single column filtering, and di
 3. Right-click on column header for sorting menu.
 
 4. Click on desired column header to display data curves or you can switch to column headers view and select columns from a list. Please note that curves are displayed based on filtered data set but disregards applied sorting.
-   ![](https://www.imshnet.com/mafscaling/lv_plot.png)
-   ![](https://www.imshnet.com/mafscaling/lv_header.png)
+   ![](https://www.imshnet.com/mafscaling/lvplot.png)
+   ![](https://www.imshnet.com/mafscaling/lvheader.png)
 
 5. Multiple column can be selected to display multiple curves.
 
@@ -980,7 +980,7 @@ The tool displays data in a table format, allows single column filtering, and di
 10. Drag the splitter bar to increase/decrease the panels. You can also click on arrows on the left-hand side of the splitter bar to extend desired panel
 
 11. Log Replay:
-    ![](https://www.imshnet.com/mafscaling/lv_play.png)
+    ![](https://www.imshnet.com/mafscaling/lvplay.png)
 
  * Click on 'Log Replay to bring up the replay window.
 

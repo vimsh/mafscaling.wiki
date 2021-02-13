@@ -695,11 +695,11 @@ _Depending on what tuning program you use have a look at "MAF (IAT) Compensation
 
 You can look at the Chart tab to see data correlation and suggested corrections
 
-![](https://www.imshnet.com/mafscaling/ic_2d.png)
+![](https://www.imshnet.com/mafscaling/ic2d.png)
 
 You can also look at suggested corrections in 3D Chart
 
-![](https://www.imshnet.com/mafscaling/ic_3d.png)
+![](https://www.imshnet.com/mafscaling/ic3d.png)
 
 
 More info can be found **[here](http://www.ft86club.com/forums/showpost.php?p=1790290&postcount=149)**

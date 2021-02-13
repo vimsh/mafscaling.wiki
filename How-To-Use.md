@@ -929,7 +929,7 @@ The tool is to help in analyzing the log data and visualizing data distribution 
 
 You can also look at the stats in 3D Chart (not always applicable)
 
-![](https://www.imshnet.com/mafscaling/ls_chart.png)
+![](https://www.imshnet.com/mafscaling/lschart.png)
 
 
 

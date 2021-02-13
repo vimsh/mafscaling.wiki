@@ -1040,6 +1040,6 @@ The tool displays data in a table format, allows single column filtering, and di
 
  * You can export selected WOT Pulls into separate CSV files (eg to use for Virtual Dyno) - click on 'Export Selected Pulls' button and pick a directory to save files into.
 
-   ![](https://www.imshnet.com/mafscaling/lv_wot.png)
+   ![](https://www.imshnet.com/mafscaling/lvwot.png)
 
 

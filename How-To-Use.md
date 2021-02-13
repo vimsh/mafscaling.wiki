@@ -871,7 +871,7 @@ You can select/deselect viewed pulls using the tick boxes in the left column. No
 
 The VE chart compares the VE for each pull and also shows the best VE line for reference.
 
-![](https://www.imshnet.com/mafscaling/wot_best_vvt4.png)
+![](https://www.imshnet.com/mafscaling/wot_bestvvt4.png)
 
 
 _3D Chart Tab_
@@ -884,7 +884,7 @@ _3D Chart Tab_
 
 Select individual pull from the drop down menu Click on 'View' button to plot data
 
-![](https://www.imshnet.com/mafscaling/wot_best_vvt5.png)
+![](https://www.imshnet.com/mafscaling/wot_bestvvt5.png)
 
 
 

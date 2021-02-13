@@ -769,7 +769,7 @@ You really need to nail MAF scaling first!
 
 6. Select if you want to build SD correction based on MAF (MAF BUilder) or based on AFR (AFR Tuner).
 
-![](https://www.imshnet.com/mafscaling/ve_settings.png)
+![](https://www.imshnet.com/mafscaling/vesettings.png)
 
 7. Click on "GO" button at the top bar right corner to generate new VE table data.
 

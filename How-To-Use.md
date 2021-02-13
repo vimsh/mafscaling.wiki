@@ -96,12 +96,12 @@ _for quick selection of cells in a table click on the first cell, hold shift key
  * Most likely the "Primary Open Loop Fueling" table will stay the same, so for auto-loading next time you can click on "Set Default" and save this table in a new file. If you do have another tune with a different "Primary Open Loop Fueling" table, you can click on "Clear" to clear out table, then paste data from second "Primary Open Loop Fueling" table, click on "Set Default" and save this table in a new file. To switch between different Primary Open Loop Fueling tables saved in files click on "Clear" to clear table, then click on "Load" to load data from file, then click on "Set Default" so that next time it will be loaded automatically.
 
 
-![](https://www.imshnet.com/mafscaling/polf.png)
+[[images/polf.png]]
 
 
 6. If you did log "Commanded Afr" / "Fueling Final Base" then you should set the "ECU Target AFR" column name in settings screen while loading log file. If that column is empty then "Primary Open Loop Fueling" table is used and values are interpolated from table (much slower).
 
-![](https://www.imshnet.com/mafscaling/ol2.png)
+[[images/ol_filters.png]]
 
 7. Now you have two ways to proceed: 
 
@@ -119,7 +119,7 @@ _for quick selection of cells in a table click on the first cell, hold shift key
 
     * OL/CL Transition - Number of Rows to Skip - this option may be used because some rows at the start and end of WOT may be incorrect due to variable WB delay.
 
-![](https://www.imshnet.com/mafscaling/ol_1.png)
+[[images/ol_main.png]]
 
 8. At this point you can save all the input data for future reference or re-scaling by clicking on "Save" button at the top bar.
 
@@ -138,7 +138,7 @@ _hover mouse over a point to see point values for x/y axes._
 _use left mouse button click-and-drag a curve point to move that point up/down (enabled for smoothing chart only)._
 
 
-![](https://www.imshnet.com/mafscaling/OL.png)
+[[images/ol_2d_plot.png]]
 
 
 1. You can click on "MafV/RPM" checkbox to view MAF Voltage change over RPM change.
@@ -262,7 +262,7 @@ _for quick selection of cells in a table click on the first cell, hold shift key
 
  * Most likely the "Primary Open Loop Fueling" table will stay the same, so for auto-loading next time you can click on "Set Default" and save this table in a new file. If you do have another tune with a different "Primary Open Loop Fueling" table, you can click on "Clear" to clear out table, then paste data from second "Primary Open Loop Fueling" table, click on "Set Default" and save this table in a new file. To switch between different Primary Open Loop Fueling tables saved in files click on "Clear" to clear table, then click on "Load" to load data from file, then click on "Set Default" so that next time it will be loaded automatically.
 
-![](https://www.imshnet.com/mafscaling/polf.png)
+[[images/polf.png]]
 
 6. Now you have two ways to proceed: 
 
@@ -270,7 +270,7 @@ _for quick selection of cells in a table click on the first cell, hold shift key
 
  * If you just log file(s) (make sure that log starts with column headers) then click on "Load Log" button, select your log file, select asked columns from log file AND set desired filters values. Please pay attention to filters on some columns to filter out noisy data. Once the log file is processed you should see closed loop data populated in the table. Repeat this procedure to load more log files - the data will be appended to the table.
 
-![](https://www.imshnet.com/mafscaling/cl2.png)
+[[images/cl_filters.png]]
 
 7. At this point you can save all the input data for future reference or re-scaling by clicking on "Save" button at the top bar.
 
@@ -278,7 +278,7 @@ _for quick selection of cells in a table click on the first cell, hold shift key
 
 9. Click on the "Chart" tab to see MAF corrected curve.
 
-![](https://www.imshnet.com/mafscaling/cl_1.png)
+[[images/cl_main.png]]
 
 
 _**Chart Tab**_
@@ -294,7 +294,7 @@ _hover mouse over a point to see point values for x/y axes._
 _use left mouse button click-and-drag a curve point to move that point up/down (enabled for smoothing chart only)._
 
 **This screen is the same as the screen for Open Loop**
-![](https://www.imshnet.com/mafscaling/OL.png)
+[[images/ol_2d_plot.png]]
 
 
 1. You can click on "dV/dt" checkbox to view dV/dt scatter plot over time.
@@ -380,7 +380,7 @@ After the new MAF Voltage values are calculated, for each MAF Voltage cell a new
 
 **Usage:**
 
-![](https://www.imshnet.com/mafscaling/rescale.png)
+[[images/rescale.png]]
 
 1. Put the new maximum desired voltage into the text box.
 
@@ -440,10 +440,10 @@ Even 2D tables extrapolation is prone to error and it has a higher risk of produ
 **Usage:**
 
 3D table
-![](https://www.imshnet.com/mafscaling/tab_rescale.png)
+[[images/tr_main.png]]
 
 2D horizontal (vertical layout is supported as well)
-![](https://www.imshnet.com/mafscaling/tabrescale2.png)
+[[images/tr_main2.png]]
 
 1. Paste your table into the first cell of the "Original Table".
 
@@ -458,10 +458,10 @@ Even 2D tables extrapolation is prone to error and it has a higher risk of produ
 6. You can change numeric precision and/or chose to display header values and/or data values as integers at any time.
 
 3D surface
-![](https://www.imshnet.com/mafscaling/tab_rescaleplot.png)
+[[images/tr_3d_plot.png]]
 
 2D Curve
-![](https://www.imshnet.com/mafscaling/tab_rescaleplot2.png)
+[[images/tr_3d_plot2.png]]
 
 
 
@@ -512,13 +512,10 @@ Where RequestedTorque (RPM) is interpolated from Requested Torque Base (RPM) tab
 **Note:**
 
 Selecting cell in the "Requested Torque (Accelerator Pedal)" table will highlight all cells used for calculation in "Requested Torque Base (RPM)" and "Target Throttle Plate Position (Requested Torque)" tables as well as result cell in "Throttle Plate vs Accelerator Pedal" table.
-
-
-
-![](https://www.imshnet.com/mafscaling/trtlmaps_1.png)
+[[images/tm_main.png]]
 
 3D surface
-![](https://www.imshnet.com/mafscaling/trtlmaps_2.png)
+[[images/tm_3d_plot.png]]
 
 
 
@@ -587,8 +584,7 @@ _Depending on what tuning program you use have a look at "Engine Load Compensati
           `scalingrpn = x,760,-,0.01933677,*`
 
 
-
-![](https://www.imshnet.com/mafscaling/lc_main.png)
+[[images/lc_main.png]]
 
 
 1. Log "Time%", "Engine Speed", "Throttle Angle %", "IAT", "AFR Learning (LTFT)", "AFR Correction (STFT)", "MAF Voltage", "AFR Stock Sensor", and "Manifold Pressure" (see the note above).
@@ -607,11 +603,11 @@ _Depending on what tuning program you use have a look at "Engine Load Compensati
 
 You can look at the Chart tab to see data correlation and suggested corrections
 
-![](https://www.imshnet.com/mafscaling/lc_2d.png)
+[[images/lc_2d_plot.png]]
 
 You can also look at suggested corrections in 3D Chart
 
-![](https://www.imshnet.com/mafscaling/lc_3d.png)
+[[images/lc_3d_plot.png]]
 
 
 More info can be found **[here](http://forums.nasioc.com/forums/showthread.php?t=2228118)**
@@ -665,7 +661,7 @@ _Note:_
 
 _Depending on what tuning program you use have a look at "MAF (IAT) Compensation" table and see in what units X-Axis (IAT) is defined in you will need to log in the same exactly units what the table X-Axis specifies._ 
 
-![](https://www.imshnet.com/mafscaling/ic_main.png)
+[[images/ic_main.png]]
 
 
 1. Log "Time", "Engine Speed", "Throttle Angle %", "IAT" (see the note above), "AFR Learning (LTFT)", "AFR Correction (STFT)", "MAF Voltage", "Wideband AFR", "Mass Airflow", "CL/OL Status", and if your logging tool has it - "Commanded AFR" / "Fueling Final Base" to use as "ECU Target AFR". Additionally if you intend to use "Primary Open Loop Fueling" table (i.e. you do not have "Commanded Afr" or "FFB" available) you must log "Engine Load (g/rev)" if table has load-based Y-Axis or "Manifold Absolute Pressure (psi absolute)" if table's Y-Axis is MAP-based.
@@ -695,11 +691,11 @@ _Depending on what tuning program you use have a look at "MAF (IAT) Compensation
 
 You can look at the Chart tab to see data correlation and suggested corrections
 
-![](https://www.imshnet.com/mafscaling/ic2d.png)
+[[images/ic_2d_plot.png]]
 
 You can also look at suggested corrections in 3D Chart
 
-![](https://www.imshnet.com/mafscaling/ic3d.png)
+[[images/ic_3d_plot.png]]
 
 
 More info can be found **[here](http://www.ft86club.com/forums/showpost.php?p=1790290&postcount=149)**
@@ -761,7 +757,7 @@ You really need to nail MAF scaling first!
 
 3. Click on "Load Log" button, select your log file(s), select asked columns from log file AND set desired filters values. If the tool you're planning to use is AFR Tuner, select "Open Loop" or "Closed Loop" from the drop down at the top of the screen. Once the log file is processed you should see data populated in the table.
 
-![](https://www.imshnet.com/mafscaling/ve_load_log.png)
+[[images/ve_filters.png]]
 
 4. Select SD implementation you have from the drop down menu.
 
@@ -769,7 +765,7 @@ You really need to nail MAF scaling first!
 
 6. Select if you want to build SD correction based on MAF (MAF BUilder) or based on AFR (AFR Tuner).
 
-![](https://www.imshnet.com/mafscaling/vesettings.png)
+[[images/ve_settings.png]]
 
 7. Click on "GO" button at the top bar right corner to generate new VE table data.
 
@@ -777,11 +773,11 @@ You really need to nail MAF scaling first!
 
 9. Once you have copied your new VE table values from the result table to your ROM, save a new ROM with the changes made.
 
-![](https://www.imshnet.com/mafscaling/veresult.png)
+[[images/ve_result.png]]
 
-![](https://www.imshnet.com/mafscaling/ve2d.png)
+[[images/ve_2d_plot.png]]
 
-![](https://www.imshnet.com/mafscaling/ve3d.png)
+[[images/ve_3d_plot.png]]
 
 
 More info can be found **[here](http://www.romraider.com/forum/viewtopic.php?f=32&t=8080)**
@@ -852,17 +848,17 @@ _Data Tab_
 
 1. Copy your VVT table and paste into the RPM #1 column (RPM #2 optional). This will leave the RPM Y-Axis values. Click Save RPM Columns button if these will be used for all future uses of this tool.
 
-![](https://www.imshnet.com/mafscaling/wot_best_vvt1.png)
+[[images/wbvvt_main.png]]
 
 2. Click Load Log button and select log file. Select column headers from the log and set the parameters. Note that VVT System #2 is only required if values in RPM #2 column of the main screen.
 
-![](https://www.imshnet.com/mafscaling/wot_best_vvt2.png)
+[[images/wbvvt_filters.png]]
 
 You can load multiple logs into one comparison, so click Load Log button again and repeat until all logs are loaded.
 
 3. Click GO button. The best VE at the RPM axis points are calculated and the corresponding VVT values from the logs are shown in the VVT1 and VVT2 columns.
 
-![](https://www.imshnet.com/mafscaling/wot_bestvvt3.png)
+[[images/wbvvt_result.png]]
 
 
 _Chart Tab_
@@ -871,7 +867,7 @@ You can select/deselect viewed pulls using the tick boxes in the left column. No
 
 The VE chart compares the VE for each pull and also shows the best VE line for reference.
 
-![](https://www.imshnet.com/mafscaling/wot_bestvvt4.png)
+[[images/wbvvt_2d_plot.png]]
 
 
 _3D Chart Tab_
@@ -884,7 +880,7 @@ _3D Chart Tab_
 
 Select individual pull from the drop down menu Click on 'View' button to plot data
 
-![](https://www.imshnet.com/mafscaling/wot_bestvvt5.png)
+[[images/wbvvt_3d_plot.png]]
 
 
 
@@ -903,7 +899,7 @@ The tool is to help in analyzing the log data and visualizing data distribution 
 
 **Usage:**
 
-![](https://www.imshnet.com/mafscaling/ls_mainscreen.png)
+[[images/ls_main.png]]
 
 1. Select log file(s) to be analyzed. Please note that if more than one files are being opened the Time column would not be added to the drop downs. In addition, all files must have the same columns.
 
@@ -915,7 +911,7 @@ The tool is to help in analyzing the log data and visualizing data distribution 
 
 5. Set X-Axis rounding - 'step' (eg 0.1 for Engine Load) or set the fixed scaling values for X-Axis column (please note that setting step takes priority over fixed scale values).
 
-![](https://www.imshnet.com/mafscaling/ls_set_axes.png)
+[[images/ls_axes.png]]
 
 6. Set Y-Axis rounding - 'step' (eg 200 for Engine Speed) or set the fixed scaling values for Y-Axis column (please note that setting step takes priority over fixed scale values).
 
@@ -923,14 +919,13 @@ The tool is to help in analyzing the log data and visualizing data distribution 
 
 8. Optionally set the filter(s) columns, comparison method, and value to be compared against. Please note that the row log data value for Data column will be compared against the filter. Also note that for equality the Data column values are rounded to the same number of decimal points as the filter input value.
 
-![](https://www.imshnet.com/mafscaling/ls_filters.png)
+[[images/ls_filters.png]]
 
 9. Click on 'GO' button.
 
 You can also look at the stats in 3D Chart (not always applicable)
 
-![](https://www.imshnet.com/mafscaling/lschart.png)
-
+[[images/ls_3d_plot.png]]
 
 
 
@@ -964,8 +959,8 @@ The tool displays data in a table format, allows single column filtering, and di
 3. Right-click on column header for sorting menu.
 
 4. Click on desired column header to display data curves or you can switch to column headers view and select columns from a list. Please note that curves are displayed based on filtered data set but disregards applied sorting.
-   ![](https://www.imshnet.com/mafscaling/lvplot.png)
-   ![](https://www.imshnet.com/mafscaling/lvheader.png)
+   [[images/lv_2d_plot.png]]
+   [[images/lv_col_list.png]]
 
 5. Multiple column can be selected to display multiple curves.
 
@@ -980,7 +975,7 @@ The tool displays data in a table format, allows single column filtering, and di
 10. Drag the splitter bar to increase/decrease the panels. You can also click on arrows on the left-hand side of the splitter bar to extend desired panel
 
 11. Log Replay:
-    ![](https://www.imshnet.com/mafscaling/lvplay.png)
+	[[images/lv_play.png]]
 
  * Click on 'Log Replay to bring up the replay window.
 
@@ -1014,7 +1009,7 @@ The tool displays data in a table format, allows single column filtering, and di
 
  * Click on 'View' button to plot data
 
-   ![](https://www.imshnet.com/mafscaling/lv_3d.png)
+   [[images/lv_3d_plot.png]]
 
 **_WOT Pulls_**
 
@@ -1040,6 +1035,6 @@ The tool displays data in a table format, allows single column filtering, and di
 
  * You can export selected WOT Pulls into separate CSV files (eg to use for Virtual Dyno) - click on 'Export Selected Pulls' button and pick a directory to save files into.
 
-   ![](https://www.imshnet.com/mafscaling/lvwot.png)
+   [[images/lv_wot.png]]
 
 

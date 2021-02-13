@@ -777,11 +777,11 @@ You really need to nail MAF scaling first!
 
 9. Once you have copied your new VE table values from the result table to your ROM, save a new ROM with the changes made.
 
-![](https://www.imshnet.com/mafscaling/ve_result.png)
+![](https://www.imshnet.com/mafscaling/veresult.png)
 
-![](https://www.imshnet.com/mafscaling/ve_2d.png)
+![](https://www.imshnet.com/mafscaling/ve2d.png)
 
-![](https://www.imshnet.com/mafscaling/ve_3d.png)
+![](https://www.imshnet.com/mafscaling/ve3d.png)
 
 
 More info can be found **[here](http://www.romraider.com/forum/viewtopic.php?f=32&t=8080)**

@@ -11,6 +11,8 @@
 
 2. **[Closed Loop](How-To-Use#closed-loop)** - used for closed loop MAF scaling. Same as Open Loop you would use it whenever you install upgrades that change Air/Fuel ratio, eg CAI (Cold Air Intake), larger injectors.
 
+2. **[MAF OL/CL Merge](How-To-Use#maf-ol/cl-merge)** - used for merging and fitting open loop / closed loop MAF scalings. When a MAF OL scaling and CL scaling is done from the same log this tool should help to merge both scalings while also applying fitting algorithm to smooth the curve.
+
 3. **[MAF Rescale](How-To-Use#maf-rescale)** - used for custom MAF reallocation of existing curve points. Sometimes after adding modifications and rescaling (Open/Closed loop) the MAF table you may find out that some of the points at low MAF voltage scale are never hit (at idle your log shows MAFv values which are closer to 3rd or 4th point of MAF scaling), and some other times you may find that the points at high MAF voltage scale are never hit (at WOT redline cutoff you log shows MAFv values closer to some point which has 3-4 more points after it). Those "unused" points could be reallocated to the mid-upper effective range to improving the accuracy of Air/Fuel calculation of closed/open loop transitional and open loop area of MAF curve.
 
 4. **[Table Rescale](How-To-Use#table-rescale)** - used for rescaling of existing 2D/3D table header values. Two interpolation methods are provided - Linear and CusbicSpline for 2D tables; BiLinear and BiCubicSpline for 3D tables. The extrapolation, although is prone to error, is also doable for 2D tables, whereas for 3D tables the extrapolation is done as 2D for each row if column header value was changed or each column if row header value was changed.

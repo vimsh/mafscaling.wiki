@@ -3,6 +3,7 @@
  * [[General|How-To-Use#general]]
  * [[Open Loop|How-To-Use#open-loop]]
  * [[Closed Loop|How-To-Use#closed-loop]]
+ * [[MAF OL/CL Merge|How-To-Use#maf-olcl-merge]]
  * [[MAF Rescale|How-To-Use#rescale]]
  * [[Table Rescale|How-To-Use#table-rescale]]
  * [[Throttle Maps|How-To-Use#throttle-maps]]

@@ -358,6 +358,54 @@ More info can be found **[here](http://forums.nasioc.com/forums/showthread.php?t
 
 
 
+
+## MAF OL/CL Merge
+
+**Logic:**
+
+The tool is to help merging and fitting Open Loop and Closed Loop generated curves or just certain parts of the curve with at least 10 points.
+
+Please keep in mind that the tool simply applies fitting algos (none of which were specifically customized for MAF curve) for a best fitting of generated curve points (voltage, g/s) thus there is no guarantee that the fitted curve would make the best MAF curve.
+
+This tool can also be used as pure curve fitting/smoothing if the same MAF curve is pasted in OL and CL tables.
+
+_**The logic is as follow:**_
+
+The g/s values from Closed Loop curve are taken if voltage value for the point is less than or equal to the value specified in "CL Max V" text box. In the same manner g/s values from Open Loop curve are taken if voltage value for the point is greater than or equal to the value specified in "OL Min V" text box. All the g/s values for points where voltage falls in between the "CL Max V" and "OL Min V" will be calculated as average of CL/OL g/s values. 
+
+If "Fitting Algo" is left as "Auto Select"tThe program will run the curve through all defined fitting algorithms and pick the best fit (A measure of "goodness of fit" where 1.0 is best. Approaches R^2 if the number of points is much larger than the number of fit parameters. For power, exp by linear regression and 'Rodbard NIH Image', this is calculated for the fit actually done, not for the residuals of the original data). However you can change the algo selection and see if anything will provide the fit you prefer.
+
+**Usage:**
+
+[[images/mafolclmerge.png]]
+
+1. Set "CL Max V" value, all g/s values from Closed Loop curve will be used until this value.
+
+2. Set "OL Min V" value, all g/s values from Open Loop curve will be used from this value on.
+
+3. Optionally select fitting algorithm, otherwise the program will determine the best one based on algo fit goodness.
+
+4. Paste generated OL curve into the first table - Open Loop MAF Scaling.
+
+5. Paste generated CL curve into the second table - Closed Loop MAF Scaling.
+
+6. Select curve fitting algorithm to apply.
+
+7. The third table - Merged MAF Scaling should be populated and changed automatically.
+
+8. Copy the data to your "MAF Sensor Scaling" table.
+
+9. Once you have copied your new MAF scaling values from the result table to your ROM, save a new ROM with the changes made.
+
+10. Flash the modified ROM to your ECU.
+
+
+
+
+
+
+
+
 ## MAF Rescale
 
 **Credits:**

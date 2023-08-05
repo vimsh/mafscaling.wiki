@@ -253,6 +253,8 @@ _for quick selection of cells in a table click on the first cell, hold shift key
 4. Expand "Mass Airflow /Engine Load" tables group and copy "MAF Sensor Scaling" table by clicking "Edit"->"Copy Table" into the first cell of "Current MAF Scaling" table on the tool. If you copy MAF scaling from a vertically laid out table then use "Paste Vertical" right click menu option.
 
 5. Click "POL Fueling" button to set open loop fueling data. 
+_Note:_
+Please note that POL table data is not used in calculations! Only X/Y-axes are used from POL table as references/scales for AFR tables. If POL table is not set the AFR tables will not be displayed however Closed Loop scaling would still be done.
 
  * Open your tune in RomRaider.
 

@@ -1016,13 +1016,15 @@ The tool displays data in a table format, allows single column filtering, and di
 
 7. To zoom out the plot use mouse to select area from right to left by clicking and dragging the cursor.
 
-8. Use zoom to increase performance, when the plot is zoomed in the program works faster.
+8. Use Ctrl + left mouse button click and drag the mouse to move the chart.
 
-9. If plot is zoomed in then adding or removing columns to plot do not automatically rescale the plot. So please zoom out first.
+9. Use zoom to increase performance, when the plot is zoomed in the program works faster.
 
-10. Drag the splitter bar to increase/decrease the panels. You can also click on arrows on the left-hand side of the splitter bar to extend desired panel
+10. If plot is zoomed in then adding or removing columns to plot do not automatically rescale the plot. So please zoom out first.
 
-11. Log Replay:
+11. Drag the splitter bar to increase/decrease the panels. You can also click on arrows on the left-hand side of the splitter bar to extend desired panel
+
+12. Log Replay:
 	[[images/lv_play.png]]
 
  * Click on 'Log Replay to bring up the replay window.
